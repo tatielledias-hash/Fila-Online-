@@ -7,6 +7,7 @@
 `1º semestre/2025`
 
 O Fila Online é uma aplicação web desenvolvida para otimizar o atendimento em restaurantes e lanchonetes, reduzindo o tempo de espera dos clientes em filas físicas. A proposta é permitir que o consumidor registre seu nome e número de pessoas da mesa digitalmente, acompanhe sua posição em tempo real e receba notificações quando sua vez estiver próxima. Dessa forma, o cliente ganha mais praticidade e conforto, evitando a frustração causada por longos períodos de espera.
+
 Para os estabelecimentos, a aplicação oferece um painel de controle que organiza de forma clara a fila de clientes, mostrando quantidade de pessoas por mesa, tempo médio de espera e ordem de chegada. Isso garante um atendimento mais ágil, melhora a experiência do consumidor e contribui para a credibilidade e competitividade do negócio.
 
 ## Integrantes
