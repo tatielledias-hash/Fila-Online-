@@ -1,35 +1,43 @@
 # Introdução
 
-[Aqui a equipe deve criar um texto descritivo com a visão geral do problema abordado, apresentando o ambiente e as situações envolvidas no problema.]
+O tempo de espera em filas de restaurantes é algo comum que clientes e comerciantes enfrentam, principalmente em horários de maior movimento, como almoço e janta, e dias atípicos como feriados. 
+
+Do ponto de visto do cliente, o longo período esperando em filas físicas pode causar frustração, fazendo-o desistir de consumir no local. Já para o profissional, esse problema pode gerar consequências como perda de clientes, dificuldade na administração do fluxo de atendimento e prejudica a credibilidade do local. 
+
+Com isso, pensar em uma solução que contribua para reduzir o tempo de espera e organizar de maneira mais eficiente o atendimento do estabelecimento, torna-se necessário. 
 
 ## Problema
-[Aqui a equipe deve fornecer uma descrição detalhada do problema a ser resolvido. Não é o momento adequado para abordar questões técnicas relacionadas ao desenvolvimento da aplicação. O objetivo é compreender e comunicar de maneira precisa qual é o desafio ou necessidade que motiva a criação da aplicação.]
-
-Este link pode ajudar a equipe a entender mais sobre definição do problema: [Objetivos, Problema de pesquisa e Justificativa.](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-
+Atualmente, muitas lanchonetes sofrem com longas filas presenciais, principalmente em horários de pico. Esse fator gera insatisfação do cliente, perda de vendas e sobrecarga dos atendentes. Além disso, com a rotina cada vez mais corrida e o público acostumado a soluções digitais rápidas, não ter uma forma de organizar a fila online acaba se tornando um ponto negativo para o negócio, já que o cliente espera praticidade e agilidade no atendimento. 
 
 ## Objetivos
 
-[Aqui a equipe deve realizar uma descrição detalhada dos objetivos do trabalho, ressaltando quais as questões principais do problema a serem resolvidas pelo projeto, não é a hora de apresentar requisitos detalhados.]
- 
-Este link pode ajudar a equipe a entender mais sobre definição dos objetivos: [Objetivos, Problema de pesquisa e Justificativa.](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
+O projeto tem como objetivo o desenvolvimento de uma solução digital que ajude a diminuição do tempo de espera do consumidor nas filas de restaurantes. A proposta é apresentar uma ferramenta mais prática e acessível, que possa substituir a necessidade de enfrentar filas físicas, tendo uma experiência mais eficaz. 
+
+- Melhorar a experiência do consumidor, diminuindo o tempo gasto em filas. 
+
+- Ajudar o estabelecimento no controle da chegada dos clientes e na organização atendimento. 
+
+- Garantir que clientes tenham boas experiências, atrair mais consumidores e garantir que voltem com frequência 
 
 ## Justificativa
 
-[Aqui a equipe deve descrever a importância ou a motivação para trabalhar com o problema definido. Indique as razões pelas quais a equipe escolheu o problema e definiu os objetivos.
+O projeto se justifica pela necessidade de melhorar a experiência do cliente e a produtividade operacional dos restaurantes. As filas presenciais geram insatisfação, perda de vendas e sobrecarga dos atendentes. 
 
-Devem ser apresentados dados de fontes relevantes e confiáveis sobre o problema, inserindo-o como alvo de estudo. Sugere-se que a equipe utilize questionários, entrevistas e dados estatísticos, que devem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pela equipe.]
+De acordo com um e-book do Sebrae (2021), a qualidade no atendimento, incluindo agilidade, eficiência e organização, é um dos principais fatores que determinam se um consumidor retorna ou não a um estabelecimento. Nesse sentido, o tempo de espera nas filas pode representar, não apenas um inconveniente momentâneo, mas um impacto direto na percepção de qualidade do local. 
 
-Este link pode ajudar a equipe a formular a justificativa: [Como montar a justificativa.](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Esse problema é evidente em ambientes universitários, onde a rotina dos alunos e profissionais é corrida e o tempo é limitado. Em um estudo realizado (HIGIENE ALIMENTAR, 2023) com 495 usuários de um restaurante universitário apontou que aproximadamente 39,5% dos clientes esperaram entre 15 e 30 minutos para serem atendidos, enquanto 29,5% aguardaram entre 30 e 45 minutos.  
+
+Além disso, há comprovação de que soluções digitais podem transformar esse cenário. Segundo pesquisa realizada pela TagMe em parceria com a Abrasel (2024), após a implementação de ferramentas de reservas e organização online, houve uma redução de 14,16% nas filas de espera em bares e restaurantes de São Paulo.  
+
+Portanto, o desenvolvimento de uma solução online para gerenciamento de filas se torna relevante e necessário, além de ser uma inovação acessível. A solução tem o potencial de otimizar o atendimento, trazer mais agilidade e aumentar a eficiência operacional dos estabelecimentos. 
 
 ## Público-Alvo
 
-[Aqui é necessário descrever os atores envolvidos no problema, destacando os diferentes perfis de usuários. O propósito é apresentar as características, necessidades, conhecimentos prévios e experiência com a tecnologia do público-alvo.
+O público-alvo deste projeto é composto por consumidores que frequentam restaurantes e buscam praticidade no atendimento, além de estabelecimentos que desejam otimizar sua operação e oferecer uma experiência mais satisfatória aos clientes. A solução atende tanto pessoas que possuem pouco tempo disponível quanto aquelas que priorizam conforto e organização. 
 
-Sugere-se que a equipe utilize questionários e/ou entrevistas a fim de conhecer os atores que compõem o público alvo.]
+- Estudantes universitários – costumam almoçar rapidamente entre as aulas e não querem perder tempo em filas. 
 
-Os links abaixo podem ajudar a equipe a conhecer um pouco mais sobre o público-alvo. 
+- Casais jovens – valorizam experiências práticas e modernas em seus momentos de lazer. 
 
-> - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
+- Empresários de redes de restaurantes – interessados em implementar soluções tecnológicas para melhorar a gestão de fluxo e aumentar a competitividade. 
 
