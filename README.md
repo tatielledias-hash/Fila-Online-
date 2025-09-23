@@ -1,25 +1,26 @@
 # Título do Projeto
 
-`CURSO`
+`Análise e Desenvolvimento de Sistemas - PUC Minas`
 
-`DISCIPLINA`
+`Desenvolvimento de aplicação web front-end`
 
-`SEMESTRE`
+`1º semestre/2025`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto desenvolvido.
+O Fila Online é uma aplicação web desenvolvida para otimizar o atendimento em restaurantes e lanchonetes, reduzindo o tempo de espera dos clientes em filas físicas. A proposta é permitir que o consumidor registre seu nome e número de pessoas da mesa digitalmente, acompanhe sua posição em tempo real e receba notificações quando sua vez estiver próxima. Dessa forma, o cliente ganha mais praticidade e conforto, evitando a frustração causada por longos períodos de espera.
+Para os estabelecimentos, a aplicação oferece um painel de controle que organiza de forma clara a fila de clientes, mostrando quantidade de pessoas por mesa, tempo médio de espera e ordem de chegada. Isso garante um atendimento mais ágil, melhora a experiência do consumidor e contribui para a credibilidade e competitividade do negócio.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Fernanda Gouveia Barreto e Silva
+* Ricardo Liberato 
+* Guilherme Oliveira Silva 
+* Caio Cesar dos Anjos Carvalho 
+* Tatielle Fernandes Dias 
+* Thiago Filipe Martins Matosinhos 
 
 ## Orientador
 
-* Nome completo do professor
+* Luiz Alberto Ferreira Gomes
 
 # Documentação
 
