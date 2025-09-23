@@ -7,11 +7,11 @@
 <table>
 <tbody>
 <tr align=center>
-<th colspan="2">Perfil Nome </th>
+<th colspan="2">Estudante Universitário </th>
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-<td width="600px">...</td>
+<td width="600px">Lucas é um estudante universitário de 22 anos, que costuma almoçar rapidamente entre suas aulas. Ele está sempre com o tempo apertado e prefere soluções digitais que possam ajudá-lo a ganhar tempo</td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
