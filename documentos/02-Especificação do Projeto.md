@@ -89,9 +89,9 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 | RF-07 |  A aplicação deve permitir ao usuário verificar a posição de seu pedido em uma fila de espera online.                    | Alta   |
 | RF-08 |  A aplicação deve enviar um SMS ao usuário após quando sua vez na fila online estiver próxima.                    | Alta   |
 | RF-09 |  A aplicação deve permitir ao usuário a escolha do meio de pagamento.                    |Alta  |
-| RF-10 |  A aplicação deve permitir a criação de promoções em comum para vendedores cadastrados.                    | Média   |
-| RF-11 |  A aplicação deve permitir aos vendedores cadastrados aderirem ou não as promoções.                    | Média  |
-| RF-12 |  A aplicação deve permitir a utilização de cupons de desconto.                    | Média   |
+| RF-10 |  A aplicação deve permitir a criação de promoções em comum para vendedores cadastrados.                    |  Média   |
+| RF-11 |  A aplicação deve permitir aos vendedores cadastrados aderirem ou não as promoções.                    |  Média |
+| RF-12 |  A aplicação deve permitir a utilização de cupons de desconto.                    |  Média   |
 
 **Prioridade: Alta / Média / Baixa. 
 
