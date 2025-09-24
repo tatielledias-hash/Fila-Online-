@@ -2,18 +2,22 @@
 
 O tempo de espera em filas de restaurantes é algo comum que clientes e comerciantes enfrentam, principalmente em horários de maior movimento, como almoço e janta, e dias atípicos como feriados. 
 
-Do ponto de visto do cliente, o longo período esperando em filas físicas pode causar frustração, fazendo-o desistir de consumir no local. Já para o profissional, esse problema pode gerar consequências como perda de clientes, dificuldade na administração do fluxo de atendimento e prejudica a credibilidade do local. 
+Do ponto de visto do cliente, o longo período esperando em filas físicas pode causar frustração, seja ao aguardar uma mesa ou ao enfrentar filas para fazer pedidos e retirar refeições, fazendo-o desistir de consumir no local. Já para o profissional, esse problema pode gerar consequências como superlotação, dificultam a organização do atendimento e podem comprometer a credibilidade do local, resultando em perda de clientes e de faturamento. 
 
-Com isso, pensar em uma solução que contribua para reduzir o tempo de espera e organizar de maneira mais eficiente o atendimento do estabelecimento, torna-se necessário. 
+Com isso, pensar em uma solução que contribua para reduzir o tempo de espera e organizar de maneira mais eficiente o atendimento do estabelecimento, torna-se cada vez mais necessário. O projeto Fila Online surge com a proposta de oferecer uma ferramenta que permita tanto o gerenciamento da fila de entrada quanto a realização de pedidos para retirada no local, trazendo mais praticidade para os consumidores e eficiência para os estabelecimentos. 
 
 ## Problema
-Atualmente, muitas lanchonetes sofrem com longas filas presenciais, principalmente em horários de pico. Esse fator gera insatisfação do cliente, perda de vendas e sobrecarga dos atendentes. Além disso, com a rotina cada vez mais corrida e o público acostumado a soluções digitais rápidas, não ter uma forma de organizar a fila online acaba se tornando um ponto negativo para o negócio, já que o cliente espera praticidade e agilidade no atendimento. 
+Atualmente, muitos restaurantes e lanchonetes enfrentam dificuldades em lidar com longas filas, tanto para entrada quanto para pedidos no balcão. Esse fator gera insatisfação do cliente, perda de vendas e sobrecarga dos atendentes. Além disso, com a rotina cada vez mais corrida e o público acostumado a soluções digitais rápidas, não ter uma forma de para solucionar esses problemas acaba se tornando um ponto negativo para o negócio, já que o cliente espera praticidade e agilidade no atendimento. 
 
 ## Objetivos
 
 O projeto tem como objetivo o desenvolvimento de uma solução digital que ajude a diminuição do tempo de espera do consumidor nas filas de restaurantes. A proposta é apresentar uma ferramenta mais prática e acessível, que possa substituir a necessidade de enfrentar filas físicas, tendo uma experiência mais eficaz. 
 
-- Melhorar a experiência do consumidor, diminuindo o tempo gasto em filas. 
+- Organizar a fila de entrada dos restaurantes de maneira digital, informando posição e tempo estimado de espera. 
+
+- Permitir que clientes façam pedidos online para retirada no local, evitando filas físicas no balcão e reduzindo a lotação do ambiente. 
+
+- Melhorar a experiência do consumidor, tornando a refeição mais prática e agradável. 
 
 - Ajudar o estabelecimento no controle da chegada dos clientes e na organização atendimento. 
 
