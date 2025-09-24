@@ -15,7 +15,7 @@
 <tr>
 <td><b>Necessidades</b></td>
 <td> Reduzir o tempo gasto em filas,
-Ter a opção de fazer o pedido ou se cadastrar na fila de forma digital,
+Ter a opção de fazer o pedido ou de entrar na fila de forma digital;
 Agilidade no atendimento especialmente em horários de pico.
 </td>
 </tr>
@@ -29,12 +29,12 @@ Agilidade no atendimento especialmente em horários de pico.
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-<td width="600px">Ana e João têm 28 anos e gostam de sair para jantar após o trabalho. Eles preferem um atendimento rápido e prático, valorizando a tecnologia para facilitar sua experiência no restaurante.</td>
+<td width="600px">Ana e João têm 28 anos e gostam de sair para jantar após no final de semana. Eles preferem um atendimento rápido e prático, valorizando a tecnologia para facilitar sua experiência no restaurante.</td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
-<td> Evitar longas esperas e filas físicas,
-Acesso fácil a informações sobre o tempo de espera,
+<td> Evitar longas esperas e filas físicas;
+Acesso fácil a informações sobre o tempo de espera;
 Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
 </td>
 </tr>
@@ -48,7 +48,7 @@ Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-<td width="600px">Carlos, 45 anos, é dono de uma rede de restaurantes. Ele busca constantemente formas de melhorar a operação do seu estabelecimento, principalmente em termos de eficiência e organização da fila de clientes.</td>
+<td width="600px">Carlos, 45 anos, é dono de uma rede de restaurantes. Ele busca constantemente formas de melhorar a operação do seu estabelecimento, principalmente em termos de eficiência e organização para melhorar a experiência dos seus clientes.</td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
@@ -68,8 +68,8 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 |EU COMO... `QUEM`   | QUERO/PRECISO ... `O QUE` |PARA ... `PORQUE`                 |
 |--------------------|---------------------------|----------------------------------|
 | Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto.                      | Reduzir o tempo gasto em filas ganhar agilidade e conseguir almoçar mesmo em horários de pico.                              |
-| Casal (Ana e João)                |Reservar uma mesa digitalmente e consultar facilmente o tempo de espera antes de chegar.                       | Garantir uma experiência mais confortável e sem estresse com espera.                              |
-|  Empresário (Carlos)                  | Ter um sistema para organizar o fluxo de clientes e filas e implementar uma solução digital integrada ao atendimento.                          | Agilizar processos e oferecer melhor experiência ao cliente e melhorar a eficiência operacional do restaurante e reduzir sobrecarga da equipe.                                |
+| Casal (Ana e João)                |Entrar na fila do restaurante digitalmente e consultar, facilmente, o tempo de espera antes de chegar.                       | Garantir uma experiência mais confortável e sem estresse com espera.                              |
+|  Empresário (Carlos)                  | Ter um sistema para organizar o fluxo de clientes, pedidos e filas e implementar uma solução digital integrada ao atendimento.                          | Agilizar processos e oferecer melhor experiência ao cliente e melhorar a eficiência operacional do restaurante e reduzir sobrecarga da equipe.                                |
 
 ## Requisitos do Projeto
 
@@ -82,14 +82,14 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 |-------|---------------------------------|----|
 | RF-01 |  A aplicação deve permitir ao usuário cadastrar uma conta.                    | Alta  | 
 | RF-02 |  A aplicação deve permitir ao usuário fazer o login em sua conta.                    |  Alta  |
-| RF-03 |  A aplicação deve permitir ao usuário escolher Fila Online presencial ou retirada.                    | Alta   |
+| RF-03 |  A aplicação deve permitir ao usuário escolher entre entrar na fila online ou fazer o pedido e retirar quando pronto.                    | Alta   |
 | RF-04 |  A aplicação deve permitir ao usuário acesso ao cardápio do restaurante.                    | Alta   |
 | RF-05 |  A aplicação deve permitir ao usuário realizar um pedido de refeição a um vendedor cadastrado.                    | Alta   |
 | RF-06 |  A aplicação deve permitir ao vendedor cadastrado aceitar ou rejeitar o pedido.                    | Alta   |
 | RF-07 |  A aplicação deve permitir ao usuário verificar a posição de seu pedido em uma fila de espera online.                    | Alta   |
-| RF-08 |  A aplicação deve enviar um SMS ao usuário após quando sua vez na fila online estiver próxima.                    | Alta   |
+| RF-08 |  A aplicação deve enviar um alerta ao usuário quando sua vez na fila chegar ou seu pedido estiver pronto.                    | Alta   |
 | RF-09 |  A aplicação deve permitir ao usuário a escolha do meio de pagamento.                    |Alta  |
-| RF-10 |  A aplicação deve permitir a criação de promoções em comum para vendedores cadastrados.                    |  Média   |
+| RF-10 |  A aplicação deve permitir a criação de promoções para vendedores cadastrados.                    |  Média   |
 | RF-11 |  A aplicação deve permitir aos vendedores cadastrados aderirem ou não as promoções.                    |  Média |
 | RF-12 |  A aplicação deve permitir a utilização de cupons de desconto.                    |  Média   |
 
