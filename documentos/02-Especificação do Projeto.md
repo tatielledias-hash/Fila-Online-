@@ -82,7 +82,7 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 |-------|---------------------------------|----|
 | RF-01 |  A aplicação deve permitir ao usuário cadastrar uma conta.                    | Alta  | 
 | RF-02 |  A aplicação deve permitir ao usuário fazer o login em sua conta.                    |  Alta  |
-| RF-03 |  A aplicação deve permitir ao usuário escolher entre entrar na fila online ou fazer o pedido e retirar quando pronto.                    | Alta   |
+| RF-03 |  A aplicação deve permitir ao usuário escolher entre entrar na fila online ou fazer o pedido e retirar.                    | Alta   |
 | RF-04 |  A aplicação deve permitir ao usuário acesso ao cardápio do restaurante.                    | Alta   |
 | RF-05 |  A aplicação deve permitir ao usuário realizar um pedido de refeição a um vendedor cadastrado.                    | Alta   |
 | RF-06 |  A aplicação deve permitir ao vendedor cadastrado aceitar ou rejeitar o pedido.                    | Alta   |
