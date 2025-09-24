@@ -67,8 +67,9 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 
 |EU COMO... `QUEM`   | QUERO/PRECISO ... `O QUE` |PARA ... `PORQUE`                 |
 |--------------------|---------------------------|----------------------------------|
-| Estudante universitário (Lucas)               | ...                       | ...                              |
+| Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto                      | Reduzir o tempo gasto em filas ganhar agilidade e conseguir almoçar mesmo em horários de pico                              |
 | ...                | ...                       | ...                              |
+|                    |                           |                                  |
 
 ## Requisitos do Projeto
 
