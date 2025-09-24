@@ -67,9 +67,9 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 
 |EU COMO... `QUEM`   | QUERO/PRECISO ... `O QUE` |PARA ... `PORQUE`                 |
 |--------------------|---------------------------|----------------------------------|
-| Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto                      | Reduzir o tempo gasto em filas ganhar agilidade e conseguir almoçar mesmo em horários de pico                              |
-| ...                | ...                       | ...                              |
-|                    |                           |                                  |
+| Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto.                      | Reduzir o tempo gasto em filas ganhar agilidade e conseguir almoçar mesmo em horários de pico.                              |
+| Casal (Ana e João)                |Reservar uma mesa digitalmente e consultar facilmente o tempo de espera antes de chegar.                       | Garantir uma experiência mais confortável e sem estresse com espera.                              |
+|  Empresário (Carlos)                  | Ter um sistema para organizar o fluxo de clientes e filas e implementar uma solução digital integrada ao atendimento.                          | Agilizar processos e oferecer melhor experiência ao cliente e melhorar a eficiência operacional do restaurante e reduzir sobrecarga da equipe.                                |
 
 ## Requisitos do Projeto
 
