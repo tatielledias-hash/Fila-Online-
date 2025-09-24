@@ -14,9 +14,12 @@
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
-<td> Reduzir o tempo gasto em filas,
-Ter a opção de fazer o pedido ou de entrar na fila de forma digital;
-Agilidade no atendimento especialmente em horários de pico.
+<td>
+  <ul>
+    <li>Reduzir o tempo gasto em fila;</li>
+    <li>Ter a opção de fazer o pedido ou de entrar na fila de forma digital;</li>
+    <li>Agilidade no atendimento, especialmente em horários de pico;</li>
+  </ul>
 </td>
 </tr>
 </tbody>
@@ -29,13 +32,16 @@ Agilidade no atendimento especialmente em horários de pico.
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-<td width="600px">Ana e João têm 28 anos e gostam de sair para jantar após no final de semana. Eles preferem um atendimento rápido e prático, valorizando a tecnologia para facilitar sua experiência no restaurante.</td>
+<td width="600px">Ana e João têm 28 anos e gostam de sair para jantar no final de semana. Eles preferem um atendimento rápido e prático, valorizando a tecnologia para facilitar sua experiência no restaurante.</td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
-<td> Evitar longas esperas e filas físicas;
-Acesso fácil a informações sobre o tempo de espera;
-Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
+<td> 
+  <ul>
+    <li>Evitar longas esperas e filas físicas;</li>
+    <li>Acesso fácil a informações sobre o tempo de espera;</li>
+    <li>Apreciam um ambiente confortável e eficiente onde o foco seja a experiência;</li>
+  </ul>
 </td>
 </tr>
 </tbody>
@@ -48,13 +54,16 @@ Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-<td width="600px">Carlos, 45 anos, é dono de uma rede de restaurantes. Ele busca constantemente formas de melhorar a operação do seu estabelecimento, principalmente em termos de eficiência e organização para melhorar a experiência dos seus clientes.</td>
+<td width="600px">Carlos, 45 anos, é dono de uma rede de restaurantes. Ele busca constantemente formas de melhorar a operação do seu estabelecimento, principalmente em termos de eficiência e organização para seus clientes.</td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
-<td> Melhorar o controle e organização do fluxo de clientes,
-Otimizar o tempo de atendimento e reduzir a sobrecarga dos atendentes,
-Utilizar tecnologia para agilizar processos e aumentar a competitividade do negócio.
+<td> 
+  <ul>
+    <li>Melhorar o controle e organização do fluxo de clientes;</li>
+    <li>Otimizar o tempo de atendimento e reduzir a sobrecarga dos atendentes;</li>
+    <li>Utilizar tecnologia para agilizar processos e aumentar a competitividade do negócio;</li>
+  </ul>
 </td>
 </tr>
 </tbody>
@@ -67,9 +76,9 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 
 |EU COMO... `QUEM`   | QUERO/PRECISO ... `O QUE` |PARA ... `PORQUE`                 |
 |--------------------|---------------------------|----------------------------------|
-| Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto.                      | Reduzir o tempo gasto em filas ganhar agilidade e conseguir almoçar mesmo em horários de pico.                              |
+| Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto.                      | Reduzir o tempo gasto em filas, ganhar agilidade e conseguir almoçar mesmo em horários de pico.                              |
 | Casal (Ana e João)                |Entrar na fila do restaurante digitalmente e consultar, facilmente, o tempo de espera antes de chegar.                       | Garantir uma experiência mais confortável e sem estresse com espera.                              |
-|  Empresário (Carlos)                  | Ter um sistema para organizar o fluxo de clientes, pedidos e filas e implementar uma solução digital integrada ao atendimento.                          | Agilizar processos e oferecer melhor experiência ao cliente e melhorar a eficiência operacional do restaurante e reduzir sobrecarga da equipe.                                |
+|  Empresário (Carlos)                  | Ter um sistema para organizar o fluxo de clientes, pedidos e filas e implementar uma solução digital integrada ao atendimento.                          | Agilizar processos e oferecer melhor experiência ao cliente, melhorar a eficiência operacional do restaurante e reduzir sobrecarga da equipe.                                |
 
 ## Requisitos do Projeto
 
@@ -82,7 +91,7 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 |-------|---------------------------------|----|
 | RF-01 |  A aplicação deve permitir ao usuário cadastrar uma conta.                    | Alta  | 
 | RF-02 |  A aplicação deve permitir ao usuário fazer o login em sua conta.                    |  Alta  |
-| RF-03 |  A aplicação deve permitir ao usuário escolher entre entrar na fila online ou fazer o pedido e retirar.                    | Alta   |
+| RF-03 |  A aplicação deve permitir ao usuário escolher entre entrar na fila online ou fazer um pedido e retirar no local.                    | Alta   |
 | RF-04 |  A aplicação deve permitir ao usuário acesso ao cardápio do restaurante.                    | Alta   |
 | RF-05 |  A aplicação deve permitir ao usuário realizar um pedido de refeição a um vendedor cadastrado.                    | Alta   |
 | RF-06 |  A aplicação deve permitir ao vendedor cadastrado aceitar ou rejeitar o pedido.                    | Alta   |
