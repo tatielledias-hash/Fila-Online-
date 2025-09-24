@@ -80,18 +80,18 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 
 |ID    | Descrição                | Prioridade |
 |-------|---------------------------------|----|
-| RF-01 |  A aplicação deve permitir ao usuário cadastrar uma conta.                    | ALTA  | 
-| RF-02 |  A aplicação deve permitir ao usuário fazer o login em sua conta.                    |  ALTA  |
-| RF-03 |  A aplicação deve permitir ao usuário escolher Fila Online presencial ou retirada.                    | ALTA   |
-| RF-04 |  A aplicação deve permitir ao usuário acesso ao cardápio do restaurante.                    | ALTA   |
-| RF-05 |  A aplicação deve permitir ao usuário realizar um pedido de refeição a um vendedor cadastrado.                    | ALTA   |
-| RF-06 |  A aplicação deve permitir ao vendedor cadastrado aceitar ou rejeitar o pedido.                    | ALTA   |
-| RF-07 |  A aplicação deve permitir ao usuário verificar a posição de seu pedido em uma fila de espera online.                    | ALTA   |
-| RF-08 |  A aplicação deve enviar um SMS ao usuário após quando sua vez na fila online estiver próxima.                    | ALTA   |
-| RF-09 |  A aplicação deve permitir ao usuário a escolha do meio de pagamento.                    |ALTA  |
-| RF-10 |  A aplicação deve permitir a criação de promoções em comum para vendedores cadastrados.                    | MÉDIA   |
-| RF-11 |  A aplicação deve permitir aos vendedores cadastrados aderirem ou não as promoções.                    | MÉDIA  |
-| RF-12 |  A aplicação deve permitir a utilização de cupons de desconto.                    | MÉDIA   |
+| RF-01 |  A aplicação deve permitir ao usuário cadastrar uma conta.                    | Alta  | 
+| RF-02 |  A aplicação deve permitir ao usuário fazer o login em sua conta.                    |  Alta  |
+| RF-03 |  A aplicação deve permitir ao usuário escolher Fila Online presencial ou retirada.                    | Alta   |
+| RF-04 |  A aplicação deve permitir ao usuário acesso ao cardápio do restaurante.                    | Alta   |
+| RF-05 |  A aplicação deve permitir ao usuário realizar um pedido de refeição a um vendedor cadastrado.                    | Alta   |
+| RF-06 |  A aplicação deve permitir ao vendedor cadastrado aceitar ou rejeitar o pedido.                    | Alta   |
+| RF-07 |  A aplicação deve permitir ao usuário verificar a posição de seu pedido em uma fila de espera online.                    | Alta   |
+| RF-08 |  A aplicação deve enviar um SMS ao usuário após quando sua vez na fila online estiver próxima.                    | Alta   |
+| RF-09 |  A aplicação deve permitir ao usuário a escolha do meio de pagamento.                    |Alta  |
+| RF-10 |  A aplicação deve permitir a criação de promoções em comum para vendedores cadastrados.                    | Média   |
+| RF-11 |  A aplicação deve permitir aos vendedores cadastrados aderirem ou não as promoções.                    | Média  |
+| RF-12 |  A aplicação deve permitir a utilização de cupons de desconto.                    | Média   |
 
 **Prioridade: Alta / Média / Baixa. 
 
@@ -101,8 +101,8 @@ Utilizar tecnologia para agilizar processos e aumentar a competitividade do neg�
 
 |ID      | Descrição               |Prioridade |
 |--------|-------------------------|----|
-| RNF-01 |  A aplicação deve estar disponível para Android e iOS.                    | ALTA   | 
-| RNF-02 |  Atualizações do sistema devem ser feitas em momentos de baixa demanda.                   | ALTA   | 
+| RNF-01 |  A aplicação deve estar disponível para Android e iOS.                    | Alta   | 
+| RNF-02 |  Atualizações do sistema devem ser feitas em momentos de baixa demanda.                   | Alta   | 
 
 **Prioridade: Alta / Média / Baixa. 
 
