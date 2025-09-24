@@ -44,11 +44,11 @@ Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
 </table>
 </tbody>
 <tr align=center>
-<th colspan="2">Empresário no ramo de restaurantes</th>
+<th colspan="2">Empresário no ramo de restaurantes </th>
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-td width="600px">Carlos, 45 anos, é dono de uma rede de restaurantes. Ele busca constantemente formas de melhorar a operação do seu estabelecimento, principalmente em termos de eficiência e organização da fila de clientes.</td>
+<td width="600px">Carlos, 45 anos, é dono de uma rede de restaurantes. Ele busca constantemente formas de melhorar a operação do seu estabelecimento, principalmente em termos de eficiência e organização da fila de clientes.</td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
