@@ -15,8 +15,8 @@
 <tr>
 <td><b>Necessidades</b></td>
 <td>*  Reduzir o tempo gasto em filas.
-* Ter a opção de fazer o pedido ou se cadastrar na fila de forma digital.
-*  Agilidade no atendimento, especialmente em horários de pico.
+<td>* Ter a opção de fazer o pedido ou se cadastrar na fila de forma digital.
+<td>*  Agilidade no atendimento, especialmente em horários de pico.
 </td>
 </tr>
 </tbody>
