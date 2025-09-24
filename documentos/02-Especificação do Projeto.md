@@ -10,13 +10,32 @@
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
-<td width="600px">Lucas é um estudante universitário de 22 anos, que costuma almoçar rapidamente entre suas aulas. Ele está sempre com o tempo apertado e prefere soluções digitais que possam ajudá-lo a ganhar tempo</td>
+<td width="600px">Lucas é um estudante universitário de 22 anos, que costuma almoçar rapidamente entre suas aulas. Ele está sempre com o tempo apertado e prefere soluções digitais que possam ajudá-lo a ganhar tempo. </td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
 <td> Reduzir o tempo gasto em filas,
 Ter a opção de fazer o pedido ou se cadastrar na fila de forma digital,
 Agilidade no atendimento especialmente em horários de pico.
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr align=center>  
+<th colspan="2">Casal  </th>
+</tr>
+<tr>
+<td width="150px"><b>Descrição</b></td>
+<td width="600px">Ana e João têm 28 anos e gostam de sair para jantar após o trabalho. Eles preferem um atendimento rápido e prático, valorizando a tecnologia para facilitar sua experiência no restaurante.</td>
+</tr>
+<tr>
+<td><b>Necessidades</b></td>
+<td> Evitar longas esperas e filas físicas,
+Acesso fácil a informações sobre o tempo de espera,
+Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
 </td>
 </tr>
 </tbody>
