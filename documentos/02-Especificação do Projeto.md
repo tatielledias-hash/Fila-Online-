@@ -41,8 +41,8 @@ Apreciam um ambiente confortável e eficiente onde o foco seja a experiência.
 </tbody>
 </table>
 
-</table>
-</tbody>
+<table>
+<tbody>
 <tr align=center>
 <th colspan="2">Empresário no ramo de restaurantes </th>
 </tr>
