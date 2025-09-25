@@ -73,6 +73,9 @@
 <tbody>
 <tr align=center>
 <th colspan="2">Turista </th>
+</tr>
+<tr>
+<td width="150px"><b>Descrição</b></td>
 <td width="600px">Gisa, 30 anos, é uma turista que viaja com amigos e está em uma cidade nova. Ela procura restaurantes com boa comida e um atendimento rápido, já que seu tempo na cidade é limitado.</td>
 </tr>
 <tr>
@@ -131,14 +134,14 @@
 
 |ID      | Descrição               |Prioridade |
 |--------|-------------------------|----|
-| RNF-01 |  A aplicação deve ser compatível com os principais navegadores do mercado: Google Chrome, Firefox e Microsoft Edge.                    | Alta   | 
+| RNF-01  |  A aplicação deve ser compatível com os principais navegadores do mercado: Google Chrome, Firefox e Microsoft Edge.                    | Alta   | 
 | RNF-02 |  O sistema deve garantir a segurança dos dados do usuário.                   | Alta   | 
-| RNF-02 |  O sistema deve ser capaz de escalar para suportar um grande número de usuários simultâneos sem perda significativa de desempenho.         | Alta   |
-| RNF-02 |  O sistema deve ter disponibilidade de 99,9%, com um plano de recuperação de falhas que garanta a continuidade do serviço.                | Alta   |
-| RNF-02 |  A aplicação deverá ter um design responsivo permitindo a visualização em diferentes dispositivos.                          | Alta   |
-| RNF-02 |  A aplicação deve ser publicada em um ambiente acessível público na Internet.                                  | Alta   |
-| RNF-02 |  As operações do sistema, como cadastros e geração de relatórios, devem ser processadas em no máximo 5 segundos.                  | Alta   |
-| RNF-02 |  O sistema deve suportar diferentes perfis de usuário, permitindo personalização de acordo com as necessidades individuais.                  | Alta   |
+| RNF-03 |  O sistema deve ser capaz de escalar para suportar um grande número de usuários simultâneos sem perda significativa de desempenho.         | Alta   |
+| RNF-04 |  O sistema deve ter disponibilidade de 99,9%, com um plano de recuperação de falhas que garanta a continuidade do serviço.                | Alta   |
+| RNF-05 |  A aplicação deverá ter um design responsivo permitindo a visualização em diferentes dispositivos.                          | Alta   |
+| RNF-06 |  A aplicação deve ser publicada em um ambiente acessível público na Internet.                                  | Alta   |
+| RNF-07 |  As operações do sistema, como cadastros e geração de relatórios, devem ser processadas em no máximo 5 segundos.                  | Alta   |
+| RNF-08 |  O sistema deve suportar diferentes perfis de usuário, permitindo personalização de acordo com as necessidades individuais.                  | Alta   |
 
 **Prioridade: Alta / Média / Baixa. 
 
