@@ -50,7 +50,15 @@ A equipe utiliza o Scrum como base para definição do processo de desenvolvimen
   
 ### Ferramentas
 
-[Descreva aqui as ferramentas empregadas no projeto e os ambiente de trabalho utilizados pela  equipe para desenvolvê-lo. Abrange a relação de ambientes utilizados, a estrutura para gestão do código fonte, além da definição do processo e ferramenta através dos quais a equipe se organiza (Gestão de Times).]
+O projeto foi desenvolvido em diferentes plataformas, cada uma desempenhando um papel específico para garantir a organização, o versionamento e a comunicação entre a equipe, as ferramentas utilizadas no projeto são:
+ 
+- O repositório de código-fonte foi mantido no GitHub, possibilitando o controle de versão e a colaboração entre os integrantes.
+ 
+- Além disso, os documentos do projeto também foram centralizados no GitHub, facilitando o acesso e a manutenção das informações.
+
+- Para o desenvolvimento do projeto de interface, utilizou-se o Figma, permitindo a prototipação e a definição do design da aplicação
+
+- As plataformas de comunicação para a realização do projeto foram; Whatsapp (comunicação diaria e rapida entre a equipe), e Microsoft Teams (para manutenção e atualização do projeto).
 
 Os artefatos do projeto são desenvolvidos a partir de diversas plataformas e a relação dos ambientes com seu respectivo propósito é apresentada na tabela que se segue.
 
