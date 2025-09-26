@@ -101,6 +101,7 @@
 | Estudante universitário (Lucas)               | Fazer o pedido pelo celular e receber notificações quando o pedido estiver pronto.                      | Reduzir o tempo gasto em filas, ganhar agilidade e conseguir almoçar mesmo em horários de pico.                              |
 | Casal (Ana e João)                |Entrar na fila do restaurante digitalmente e consultar, facilmente, o tempo de espera antes de chegar.                       | Garantir uma experiência mais confortável e sem estresse com espera.                              |
 |  Empresário (Carlos)                  | Ter um sistema para organizar o fluxo de clientes, pedidos e filas e implementar uma solução digital integrada ao atendimento.                          | Agilizar processos e oferecer melhor experiência ao cliente, melhorar a eficiência operacional do restaurante e reduzir sobrecarga da equipe.                                |
+|  Turista (Gisa)                  | Um sistema para facilitar a compra e retirada de refeições.                          | Minimizar no deslcamento entre os pontos turiscos em que ela quer visitar.                                |
 
 
 ## Requisitos do Projeto
