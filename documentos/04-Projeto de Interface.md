@@ -3,14 +3,11 @@
 
 ## User Flow
 
-Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapear todo fluxo de navegação do usuário na aplicação. Essa técnica funciona para alinhar os caminhos e as possíveis ações que o usuário pode fazer junto com os membros de sua equipe.
+O diagrama ilustrado na imagem abaixo representa o caminho de navegação do usuário pelas telas do sistema. Esse percurso é descrito com mais detalhes na seção de Protótipo de baixa fidelidade a seguir. Para acessar o protótipo interativo, utilize o link: https://lucid.app/lucidchart/d2359dab-5e46-4258-898f-cb849dd18623/edit?viewport_loc=24%2C250%2C2254…
 
-[Adicione aqui o diagrama de fluxo de usuário da sua aplicação.] 
+![cb2c4227-d2c6-46fc-80f0-c9ffb7f55446](https://github.com/user-attachments/assets/4d4bb1b0-5514-4d69-836a-08ec86876a29)
 
-> **Links Úteis**:
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-> - [Top 25 User Flow Tools & Templates for Smooth](https://www.mockplus.com/blog/post/user-flow-tools)
+
 
 ## Protótipo
 
