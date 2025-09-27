@@ -3,8 +3,10 @@
 
 ## User Flow
 
-O diagrama ilustrado na imagem abaixo representa o caminho de navegação do usuário pelas telas do sistema. Esse percurso é descrito com mais detalhes na seção de Protótipo de baixa fidelidade a seguir. Para acessar o protótipo interativo, utilize o link: https://lucid.app/lucidchart/d2359dab-5e46-4258-898f-cb849dd18623/edit?viewport_loc=24%2C250%2C2254…
+O diagrama ilustrado na imagem abaixo representa o caminho de navegação do usuário pelas telas do sistema. Esse percurso é descrito com mais detalhes na seção de Protótipo de baixa fidelidade a seguir. Para acessar o protótipo interativo, utilize o link: [LucidCharts](https://lucid.app/lucidchart/d2359dab-5e46-4258-898f-cb849dd18623/edit?viewport_loc=24%2C250%2C2254…)
 
+
+ 
 ![cb2c4227-d2c6-46fc-80f0-c9ffb7f55446](https://github.com/user-attachments/assets/4d4bb1b0-5514-4d69-836a-08ec86876a29)
 
 
