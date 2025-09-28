@@ -16,7 +16,7 @@ A equipe utiliza o Scrum como base para definição do processo de desenvolvimen
 - Scrum Master: Ricardo Liberato.
 - Product Owner: Fernanda Gouveia.
 - Equipe de Desenvolvimento: Fernanda Gouveia, Ricardo Liberato, Guilherme Silva, Caio Cesar, Tatielle Fernandes, Thiago Martins.
-- Equipe de Design: Guilherme Silva, Caio Cesar, Tatielle Fernandes e Thiago Martins.
+- Equipe de Design: Fernanda Gouveia, Ricardo Liberato, Guilherme Silva, Caio Cesar, Tatielle Fernandes e Thiago Martins.
 
 
 
