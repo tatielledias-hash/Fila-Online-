@@ -38,14 +38,14 @@ A equipe utiliza o Scrum como base para definição do processo de desenvolvimen
   <li>Bug (Erro no código)</li>
   <li>Desenvolvimento (Development)</li>
   <li>Documentação (Documentation)</li>
-  <li>Gerência de Projetos (Project Management)</li>
   <li>Infraestrutura (Infrastructure)</li>
+  <li>Gerência de Projetos (Project Management)</li>
   <li>Testes (Tests)</li>
 </ul>
 
 <figure> 
-  <img src="https://user-images.githubusercontent.com/100447878/164068979-9eed46e1-9b44-461e-ab88-c2388e6767a1.png"
-    <figcaption>Figura 3 - Tela do esquema de cores e categorias</figcaption>
+  <img width="642" height="388" alt="SCR-20250928-clbt" src="https://github.com/user-attachments/assets/adbd61c4-8fa9-453a-9485-fcf1e189500f" /> 
+  Figura 3 - Tela do esquema de cores e categorias</figcaption>
 </figure> 
   
 ### Ferramentas
