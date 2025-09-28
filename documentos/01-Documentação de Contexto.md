@@ -33,7 +33,7 @@ Esse problema é evidente em ambientes universitários, onde a rotina dos alunos
 
 Além disso, há comprovação de que soluções digitais podem transformar esse cenário. Segundo pesquisa realizada pela TagMe em parceria com a Abrasel (2024), após a implementação de ferramentas de reservas e organização online, houve uma redução de 14,16% nas filas de espera em bares e restaurantes de São Paulo.  
 
-Portanto, o desenvolvimento de uma solução online para gerenciamento de filas se torna relevante e necessário, além de ser uma inovação acessível. A solução tem o potencial de otimizar o atendimento, trazer mais agilidade e aumentar a eficiência operacional dos estabelecimentos. 
+Embora já existam algumas modalidades de aplicativos para gerenciamento de filas online no setor de alimentação, percebe-se uma oportunidade de mercado na falta de uma opção de prioridade, ou “fura-fila”, nos aplicativos de gerenciamentos de fila que atendem a bares, lanchonetes e restaurantes. Essa opção busca atender a demanda de clientes que não apenas desejam evitar o tempo de espera dentro do estabelecimento, mas que também desejam ser atendidos o mais rápido possível, desde o momento que fizeram o pedido. 
 
 ## Público-Alvo
 
