@@ -13,6 +13,7 @@ O site em HTML/CSS/JS é um projeto estático. É necessário implantá-lo em um
 
 ## Histórico de versões
 
-### [0.1.0] - DD/MM/AAAA
-#### Adicionado/Atualizado/Removido
-- Relação de artefatos ...
+### [0.1.0] - 17/10/2025
+#### Adicionado
+- Homepage: arquivos HTML, CSS e imagens.
+- Tela de Fila Online: arquivos HTML e CSS.
