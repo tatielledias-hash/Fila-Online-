@@ -18,7 +18,7 @@ O site em HTML/CSS/JS é um projeto estático. É necessário implantá-lo em um
 - Homepage: arquivos HTML, CSS e imagens.
 - Tela de Fila Online: arquivos HTML e CSS.
 
-### [0.1.0] - 23/10/2025
+### [0.1.1] - 23/10/2025
 #### Adicionado
-- Homepage: arquivos HTML, CSS, JAVASCRISPT e imagens.
-- Painel dos Vendedores: arquivos HTML,CSS E JAVASCRISPT .
+- Homepage: arquivos HTML, CSS, JS e imagens.
+- Painel dos Vendedores: arquivos HTML,CSS E JS .
