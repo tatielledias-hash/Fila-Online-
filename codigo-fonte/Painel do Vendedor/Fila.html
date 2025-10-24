@@ -1,0 +1,76 @@
+ <html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Vendedor</title>
+<link rel="stylesheet" href="reset.css">  
+<link rel="stylesheet" href="style.css"> 
+<link rel="stylesheet" href="headerfooter.css">
+</head>
+<body>
+<header class="header">
+    <div class="logo">
+      <a href="#inicio">
+        <img src="./Imagem/logo.png" alt="LOGO">
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="#fila">Fila</a>
+      <a href="#pedido">Pedido</a>
+      <a href="#cardapio">Cardápio</a>
+      <button class="login-btn">Login</button>
+    </nav>
+  </header> 
+  <h1>Painel do Vendedor</h1>
+
+  <main>
+    <h2>Pedidos Recebidos</h2>
+
+    <div class="pedido prioridade" id="pedido1">
+      <div class="info">
+        <p><strong>Cliente:</strong> Lucas</p>
+        <p><strong>Produto:</strong> Marmitez</p>
+        <p><strong>Valor:</strong> R$ 19,90</p>
+        <p class="status"></p>
+      </div>
+      <div class="acoes">
+        <button class="aceitar" onclick="atualizarStatus('pedido1', 'aceito')">Aceitar</button>
+        <button class="rejeitar" onclick="atualizarStatus('pedido1', 'rejeitado')">Rejeitar</button>
+      </div>
+    </div>
+
+    <div class="pedido" id="pedido2">
+      <div class="info">
+        <p><strong>Cliente:</strong> Ana</p>
+        <p><strong>Produto:</strong> Macarrão </p>
+        <p><strong>Valor:</strong> R$ 10,00</p>
+        <p class="status"></p>
+      </div>
+      <div class="acoes">
+        <button class="aceitar" onclick="atualizarStatus('pedido2', 'aceito')">Aceitar</button>
+        <button class="rejeitar" onclick="atualizarStatus('pedido2', 'rejeitado')">Rejeitar</button>
+      </div>
+    </div>
+
+   <div class="pedido" id="pedido3">
+      <div class="info">
+        <p><strong>Cliente:</strong> João</p>
+        <p><strong>Produto:</strong> Porção de batata frita </p>
+        <p><strong>Valor:</strong> R$ 26,00</p>
+        <p class="status"></p>
+      </div>
+       <div class="acoes">
+        <button class="aceitar" onclick="atualizarStatus('pedido3', 'aceito')">Aceitar</button>
+        <button class="rejeitar" onclick="atualizarStatus('pedido3', 'rejeitado')">Rejeitar</button>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-text">
+      <span class="copyright">&COPY; 2025 Fila Online</span>
+      <span class="rights">Todos os direitos reservados</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
