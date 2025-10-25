@@ -20,5 +20,9 @@ O site em HTML/CSS/JS é um projeto estático. É necessário implantá-lo em um
 
 ### [0.1.1] - 23/10/2025
 #### Adicionado
-- Homepage: arquivos HTML, CSS, JS e imagens.
 - Painel dos Vendedores: arquivos HTML,CSS E JS .
+
+ ### [0.1.2] - 25/10/2025
+ #### Adicionado
+- Página de login, página de cadastro e de recuperação de senha: Arquivos HTML e CSS.
+  
