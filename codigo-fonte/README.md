@@ -26,3 +26,6 @@ O site em HTML/CSS/JS é um projeto estático. É necessário implantá-lo em um
  #### Adicionado
 - Página de login, página de cadastro e de recuperação de senha: Arquivos HTML e CSS.
   
+ ### [0.1.3] - 25/10/2025
+ #### Adicionado
+ - Pagina de criação de promoção para os vendedores: Arquivos HTML e CSS.
