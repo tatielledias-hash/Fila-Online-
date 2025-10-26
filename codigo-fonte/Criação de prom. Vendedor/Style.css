@@ -1,0 +1,46 @@
+main{
+    flex: 1;
+    display: flex;
+        justify-content: center;
+        align-items: center;  
+    }
+
+body{
+    height: 100vh;
+    }
+
+    section {
+        
+      background: white;
+      width: 60%;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+        text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input, select, textarea, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      background: #d62828;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #b81e1e;
+    }
+  
