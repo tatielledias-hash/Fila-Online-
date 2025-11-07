@@ -4,11 +4,10 @@
 ## User Flow
 
 O diagrama ilustrado abaixo na Figura 1 representa o caminho de navegação do usuário pelas telas do sistema e na figura 2 mostra o fluxo do estabeleciemento pelo sistem. Esse percurso é descrito com mais detalhes na seção de Protótipo  a seguir. Utilize esses links para acessar o fluxograma do [Cliente](https://lucid.app/lucidchart/d2359dab-5e46-4258-898f-cb849dd18623/edit?viewport_loc=24%2C250%2C2254…) e do [Estabelecimento](https://lucid.app/lucidchart/5da4c5cb-7251-4d93-a682-857d4d2a1428/edit?viewport_loc=3%2C-235%2C2116%2C1177%2C0_0&invitationId=inv_5a5845d8-5fc9-47e0-ae39-c6660b15d697)
-
-<img width="1774" height="763" alt="Fluxograma_Cliente" src="https://github.com/user-attachments/assets/7e2ef0b0-e2fc-4983-9f80-8bff693c9cb7" />
+<img width="1878" height="780" alt="Fluxograma-clientes" src="https://github.com/user-attachments/assets/75a56d7f-ce5e-4903-9656-8df295ac94a9" />
 Figura 1 - Fluxo do Cliente
 <hr>
-<img width="1813" height="549" alt="Fluxograma_Adm" src="https://github.com/user-attachments/assets/d73d2038-2652-487c-a67c-41cfa6b09536" />
+<img width="1233" height="582" alt="Fluxograma-estabelecimento" src="https://github.com/user-attachments/assets/5b93a59b-9302-4c90-b018-f72cfdcfae70" />
 Figura 2 - Fluxo do Estabelecimento
 
 
@@ -38,11 +37,6 @@ A tela de cadastro disponibiliza campos para o preenchimento das informações p
 A tela de login disponibiliza campos para o preenchimento como, e-mail, e senha . Além disso, conta com dois botões: um para confirmar o login e outro que direciona para a página de registro caso o usuário não possua uma conta.
 
 <img width="1440" height="900" alt="Desktop-Login" src="https://github.com/user-attachments/assets/7b069311-29cd-4764-a933-b8d82e7b56d5" />
-
-### Tela - Estabelecimento
-A tela de estabelecimentos exibe todos os restaurantes disponíveis para escolha do cliente, além de oferecer um campo para digitar o nome do local, caso prefira buscar diretamente.
-
-<img width="1440" height="900" alt="Desktop-Estabelecimento" src="https://github.com/user-attachments/assets/64b4f530-35fa-44b8-ad5f-abd5f6e98459" />
 
 ### Tela - Fila Online
 A página de fila oferece campos para o usuário informar seu nome e a quantidade de pessoas para a mesa. Após inserir as informações, são exibidos a posição na fila e o tempo estimado de espera. A página também apresenta uma opção em forma de checkbox, que pode ser marcada caso o usuário deseje solicitar prioridade na fila.
