@@ -113,19 +113,20 @@
 
 |ID    | Descrição                | Prioridade |
 |-------|---------------------------------|----|
-| RF-01 |  A aplicação deve permitir ao usuário cadastrar uma conta.                    | Alta  | 
-| RF-02 |  A aplicação deve permitir ao usuário fazer o login em sua conta.                    |  Alta  |
+| RF-01 |  A aplicação deve permitir cadastrar uma conta.                    | Alta  | 
+| RF-02 |  A aplicação deve permitir fazer o login em sua conta.                    |  Alta  |
 | RF-03 |  A aplicação deve permitir ao usuário escolher entre entrar na fila online ou fazer um pedido e retirar no local.                    | Alta   |
-| RF-04 |  A aplicação deve permitir que o usuário opte pela migração para uma fila prioritária através de uma taxa adicional                   | Alta   |
+| RF-04 |  A aplicação deve permitir que o usuário opte pela migração para uma fila prioritária através de uma taxa adicional.                   | Alta   |
 | RF-05 |  A aplicação deve permitir ao usuário acesso ao cardápio do restaurante.                    | Alta   |
-| RF-06 |  A aplicação deve permitir ao usuário realizar um pedido de refeição a um vendedor cadastrado.                    | Alta   |
-| RF-07 |  A aplicação deve permitir ao vendedor cadastrado aceitar ou rejeitar o pedido.                    | Alta   |
+| RF-06 |  A aplicação deve permitir ao usuário realizar um pedido de refeição ao estabelecimento.                    | Alta   |
+| RF-07 |  A aplicação deve permitir ao estabelecimento aceitar ou rejeitar o pedido.                    | Alta   |
 | RF-08 |  A aplicação deve permitir ao usuário verificar a posição de seu pedido em uma fila de espera online.                    | Alta   |
 | RF-09 |  A aplicação deve enviar um alerta ao usuário quando sua vez na fila chegar ou seu pedido estiver pronto.                    | Alta   |
 | RF-10 |  A aplicação deve permitir ao usuário a escolha do meio de pagamento.                    |Alta  |
-| RF-11 |  A aplicação deve permitir a criação de promoções para vendedores cadastrados.                    |  Média   |
-| RF-12 |  A aplicação deve permitir aos vendedores cadastrados aderirem ou não as promoções.                    |  Média |
-| RF-13 |  A aplicação deve permitir a utilização de cupons de desconto.                    |  Média   |
+| RF-11 |  A aplicação deve permitir que o estabelecimento crie promoções.                    |  Média   |
+| RF-12 |  A aplicação deve permitir que o usuário utilize cupons de desconto.                    |  Média |
+| RF-13 |  A aplicação deve permitir que o estabelecimento acesse os pedidos realizados e a fila online para a entrada no restaurante.                    |  Média   |
+| RF-14 | A aplicação deve permitir que o estabelecimento verifique e altere o status do cliente.                    |  Alta   |
 
 **Prioridade: Alta / Média / Baixa. 
 
