@@ -15,9 +15,7 @@ Para os estabelecimentos, a aplicação oferece um painel de controle que organi
 * Fernanda Gouveia Barreto e Silva
 * Ricardo Liberato 
 * Guilherme Oliveira Silva 
-* Caio Cesar dos Anjos Carvalho 
 * Tatielle Fernandes Dias 
-* Thiago Filipe Martins Matosinhos 
 
 ## Orientador
 
