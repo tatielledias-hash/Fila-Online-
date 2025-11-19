@@ -4,15 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Página Inicial</title>
+  <title>Fila</title>
 
   <!-- CSS -->
-  <link rel="stylesheet" href="./CSS/reset.css">
-  <link rel="stylesheet" href="./CSS/header-footer.css">
-  <link rel="stylesheet" href="./CSS/style.css">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/header-footer.css">
+  <link rel="stylesheet" href="./css/style.css">
 
-  <!-- ICON -->
-  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> -->
 </head>
 
 <body>
@@ -20,13 +18,13 @@
   <header class="header">
     <div class="logo">
       <a href="index.html">
-        <img src="./assets/logo-no_bg.png" alt="LOGO">
+        <img src="./images/logo-no_bg.png" alt="LOGO">
       </a>
     </div>
     <nav class="nav">
       <a href="fila.html">Fila</a>
       <a href="#pedido">Pedido</a>
-      <a href="#cardapio">Cardápio</a>
+      <a href="../Cardápio/cardapio.html">Cardápio</a>
       <button class="login-btn">Login</button>
     </nav>
   </header>
@@ -52,43 +50,45 @@
             <input type="checkbox" id="prioridade" name="prioridade" />
             <label for="prioridade">Deseja prioridade?</label>
           </div>
-          <p>Pague uma taxa e avance na fila!</p>
+          <p>Pague uma taxa e retire mais rápido!</p>
         </div>
 
         <button class="btn-fila" type="submit">Entrar na fila</button>
+
+        <div class="mensagem-fila">
+          <div class="card-confirmacao" id="card">
+            <h3>🍽️ Bem-vindo(a), <span id="nome-cliente"></span>!</h3>
+            <p><strong>Posição na fila:</strong> <span id="posicao"></span></p>
+            <p><strong>Tempo estimado:</strong> <span id="tempo"></span> minutos</p>
+            <p id="prioridade-msg">Prioridade ativada ⚡</p>
+          </div>
+        </div>
+
+        <div id="popupChamada" class="popup">
+          <div class="popup-content">
+            <h3>Sua vez chegou!</h3>
+            <p>Dirija-se ao balcão para ser atendido.</p>
+            <button id="btnFecharPopup">OK</button>
+          </div>
+        </div>
+
       </form>
 
-      <div class="info-fila">
-        <p>SUA POSIÇÃO NA FILA É: <span>X</span></p>
-        <p>TEMPO ESTIMADO: <span>X MINUTOS</span></p>
-      </div>
     </section>
+
   </main>
 
 
   <!-- Footer -->
   <footer class="footer">
-    <!-- <div class="icon-container">
-      <div class="social-media">
-        <a href="http://instagram.com/" target="_blank">
-          <i class="fa-brands fa-square-instagram" id="instagram-icon"></i>
-        </a>
-
-        <a href="https://www.facebook.com/" target="_blank">
-          <i class="fa-brands fa-facebook" id="facebook-icon"></i>
-        </a>
-
-        <a href="https://x.com/" target="_blank">
-          <i class="fa-brands fa-square-x-twitter" id="twitter-icon"></i>
-        </a>
-      </div>
-    </div> -->
     <div class="footer-text">
       <span class="copyright">&COPY; 2025 Fila Online</span>
       <span class="rights">Todos os direitos reservados</span>
     </div>
   </footer>
 
+  <script src="./js/fila.js"></script>
+  <script src="./js/fila-estabelecimento.js"></script>
 </body>
 
 </html>

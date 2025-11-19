@@ -1,0 +1,81 @@
+.titulo-cardapio {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.line {
+  margin: auto;
+  width: 100px;
+  margin-bottom: 20px;
+  height: 5px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 5px;
+}
+
+.cardapio-container {
+  width: 80%;
+  margin: 30px auto;
+}
+
+/* Estilo dos títulos (summary) */
+details {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 2.5px solid #1e3a8a;
+  overflow: hidden;
+}
+
+summary {
+  background-color: rgba(255, 255, 255, 0.507);
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 1.3rem;
+  padding: 15px 20px;
+  position: relative;
+}
+
+/* Área dos cards */
+.itens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.507);
+  border-radius: 0 0 12px 12px;
+}
+
+.item-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}
+
+.item-card h3 {
+  color: #ffcc00;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.item-card p {
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.item-card span {
+  font-weight: bold;
+  font-size: 0.8rem;
+}
