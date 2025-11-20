@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fila - Estabelecimento</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/header-footer.css">
+  <link rel="stylesheet" href="./css/fila-estabelecimento.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <a href="index-estabelecimento.html">
+        <img src="./images/logo-no_bg.png" alt="LOGO">
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="fila-estabelecimento.html" class="active">Fila</a>
+      <a href="pedidos-estabelecimento.html">Pedidos</a>
+      <a href="promocoes.html">Promoções</a>
+      <button class="login-btn" onclick="location.href='index.html'">Sair</button>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="fila-est-container">
+    <section class="fila-est-card">
+      <h2>Gerenciamento da Fila</h2>
+
+      <div class="fila-lista">
+        <table class="tabela-fila">
+          <thead>
+            <tr>
+              <th data-label="Cliente">Cliente</th>
+              <th data-label="Pessoas">Pessoas</th>
+              <th data-label="Prioridade">Prioridade</th>
+              <th data-label="Posição">Posição</th>
+              <th data-label="Tempo Estimado">Tempo Estimado</th>
+              <th data-label="Cliente">Ações</th>
+            </tr>
+          </thead>
+
+          <tbody id="nomes-fila">
+            <!-- Quando não tem nenhum cliente -->
+            <tr id="sem-clientes">
+              <td colspan="6">Nenhum cliente na fila no momento...</td>
+            </tr>
+            <!-- Quando tem cliente -->
+            <tr class="linha-cliente">
+              <td class="td-nome"></td>
+              <td class="td-pessoas"></td>
+              <td class="td-prioridade"></td>
+              <td class="td-posicao"></td>
+              <td class="td-tempo"></td>
+              <td>
+                <button class="btn-chamar" id="btnChamar">Chamar</button>
+                <button class="btn-remover">Remover</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+      <div class="acoes-gerais">
+        <button id="btnAtualizar" class="btn-acao">Atualizar Fila</button>
+        <button id="btnLimpar" class="btn-limpar">Limpar Tudo</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-text">
+      <span class="copyright">&copy; 2025 Fila Online</span>
+      <span class="rights">Todos os direitos reservados</span>
+    </div>
+  </footer>
+
+  <script src="./js/fila-estabelecimento.js"></script>
+  <script src="./js/clientes-atendidos.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel do Estabelecimento</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/header-footer.css" />
+  <link rel="stylesheet" href="./css/index-estabelecimento.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <a href="index-estabelecimento.html">
+        <img src="./images/logo-no_bg.png" alt="LOGO" />
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="fila-estabelecimento.html">Fila</a>
+      <a href="#pedidos-estabelecimento">Pedidos</a>
+      <a href="#promocoes">Promoções</a>
+      <button class="login-btn" onclick="location.href='../Página Inicial + Fila/index.html'">Sair</button>
+    </nav>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class=" dashboard">
+
+    <section class="welcome">
+      <h1>Bem-vindo, <span>Restaurante Exemplo</span>!</h1>
+      <p>Gerenciando sua fila, pedidos e promoções em um só lugar.</p>
+    </section>
+
+    <!-- Cards principais -->
+    <section class="cards-container">
+      <div class="card">
+        <i class="fa-solid fa-user-group"></i>
+        <h3>Clientes na Fila</h3>
+        <p class="number">5</p>
+        <button onclick="location.href=' fila-estabelecimento.html'">Ver Fila</button>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-clock"></i>
+        <h3>Tempo Médio de Espera</h3>
+        <p class="number">15 min</p>
+        <button onclick="location.href='fila-estabelecimento.html'">Acompanhar</button>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-utensils"></i>
+        <h3>Pedidos em Andamento</h3>
+        <p class="number">7</p>
+        <button onclick="location.href='#pedidos-estabelecimento'">Ver Pedidos</button>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-clipboard-check"></i>
+        <h3>Pedidos Prontos</h3>
+        <p class="number">2</p>
+        <button onclick="location.href='#pedidos-estabelecimento'">Ver Detalhes</button>
+      </div>
+    </section>
+
+    <!-- Seção Resumo e Promos -->
+    <section class="overview-grid">
+
+      <!-- Resumo do Dia -->
+      <div class="resumo-dia">
+        <div class="resumo-header">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>Resumo do Dia</h3>
+        </div>
+        <ul>
+          <li>
+            <i class="fa-solid fa-user-check"></i>
+            <span class="label">Clientes atendidos:</span>
+            <span class="value" id="clientes-atendidos">48</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-burger"></i>
+            <span class="label">Pedidos concluídos: </span>
+            <span class="value">30</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-ticket"></i>
+            <span class="label">Cupons Utilizados: </span>
+            <span class="value">11</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Promoções Ativas -->
+      <div class="promocoes">
+        <div class="promos-header">
+          <i class="fa-solid fa-gift"></i>
+          <h3>Promoções Ativas</h3>
+        </div>
+
+        <div class="promo-list">
+          <div class="promo-card">
+            <h4>Combo Burguer</h4>
+            <p>-20% até 10/11</p>
+          </div>
+          <div class="promo-card">
+            <h4>Sobremesa Grátis</h4>
+            <p>em pedidos acima de R$40</p>
+          </div>
+          <div class="promo-card">
+            <h4>Desconto de Aniversário</h4>
+            <p>-20% para aniversariantes do dia</p>
+          </div>
+        </div>
+
+        <button onclick="location.href='#promocoes'">Gerenciar Promoções</button>
+      </div>
+
+    </section>
+
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-text">
+      <span class="copyright">&COPY; 2025 Fila Online</span>
+      <span class="rights">Todos os direitos reservados</span>
+    </div>
+  </footer>
+  <script src="./js/dashboard.js"></script>
+  <script src="./js/clientes-atendidos.js"></script>
+  <script src="./js/fila-estabelecimento.js"></script>
+</body>
+
+</html>

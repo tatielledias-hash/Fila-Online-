@@ -1,0 +1,256 @@
+main {
+  flex: 1;
+}
+
+/* Espaçamento geral do conteúdo */
+.dashboard {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+/* Seção de boas-vindas */
+.welcome h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #002a5e;
+}
+
+.welcome h1 span {
+  color: #ffcc00;
+}
+
+.welcome p {
+  font-size: 1rem;
+  margin-top: 8px;
+  color: #003a78;
+}
+
+/* Grid dos cards */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+  margin-bottom: 45px;
+  justify-content: center;
+}
+
+/* Card individual */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 25px 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Ícone do card */
+.card i {
+  font-size: 1.8rem;
+  color: #0d2b57;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Título do card */
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #0d2b57;
+}
+
+/* Número central do card */
+.card .number {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1b4e91;
+  margin-bottom: 15px;
+}
+
+/* Botão do card */
+.card button {
+  background-color: #0d2b57;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+  background-color: #154a8a;
+}
+
+/* overview grid: duas colunas (resumo + promo) */
+.overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* resumo flex e promo coluna fixa */
+  gap: 28px;
+  align-items: start;
+}
+
+/* Resumo do Dia */
+
+.resumo-dia {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 18px 40px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.resumo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  color: #0d2b57;
+}
+
+.resumo-header i {
+  font-size: 20px;
+  margin-right: 8px;
+  color: #1b4e91;
+}
+
+.resumo-dia h4 {
+  font-weight: 700;
+  color: #0d2b57;
+}
+
+.resumo-dia ul {
+  padding: 0;
+}
+
+.resumo-dia li {
+  font-size: 1.1rem;
+  color: #003a78;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e6f1;
+}
+
+.resumo-dia li i {
+  color: #1b4e91;
+  margin-right: 10px;
+  width: 25px;
+  text-align: center;
+}
+
+.resumo-dia li span {
+  font-weight: 600;
+  color: #1b4e91;
+}
+
+.resumo-dia .label {
+  color: #0d2b57;
+}
+
+.resumo-dia .value {
+  font-weight: 700;
+  color: #1b4e91;
+}
+
+/* Promoções */
+.promocoes {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 18px 30px;
+  box-shadow: 0 6px 18px rgba(13, 43, 87, 0.06);
+}
+
+.promos-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  color: #0d2b57;
+}
+.promos-header i {
+  font-size: 20px;
+  color: #1b4e91;
+}
+
+.promos-header h3 {
+  color: #0d2b57;
+}
+
+.promo-list {
+  display: flex;
+  flex-direction: column;
+  /* flex-wrap: wrap; */
+  gap: 12px;
+  /* justify-content: flex-start; */
+}
+
+.promo-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  /* display: flex;
+  flex-direction: row;
+  justify-content: space-between; */
+}
+
+.promo-card h4 {
+  font-size: 1rem;
+  margin: 0 0 6px 0;
+  color: #002a5e;
+  font-weight: 600;
+}
+
+.promo-card p {
+  font-size: 0.9rem;
+  color: #003a78;
+  margin: 0;
+}
+
+.promocoes button {
+  background-color: #0d2b57;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.promocoes button:hover {
+  background-color: #154a8a;
+}
+
+/* Responsividade */
+@media (max-width: 830px) {
+  .dashboard {
+    padding: 40px 20px;
+  }
+
+  .welcome h1 {
+    font-size: 1.8rem;
+  }
+
+  .overview-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .promocoes {
+    width: 100%;
+  }
+
+  .cards-container {
+    gap: 20px;
+  }
+
+  .resumo-dia {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .promo-cards {
+    justify-content: center;
+  }
+}
