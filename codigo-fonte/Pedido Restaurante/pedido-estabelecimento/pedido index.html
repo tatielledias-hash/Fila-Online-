@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Moderno</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="header-footer.css">
+    <link rel="stylesheet" href="pedido style.css">
+</head>
+<body>
+       <header>
+        <div class="logo">
+      <a href="index.html">
+        <img src="logo-no_bg.png" alt="LOGO">
+      </a>
+    </div>
+
+    <nav class="nav">
+      <a href="fila.html">Fila</a>
+      <a href="#pedido">Pedido</a>
+      <a href="#cardapio">Cardápio</a>
+      <button class="login-btn">Login</button>
+    </nav>
+
+   </header>
+   <main>
+     <div class="container">
+        <h1>Faça seu Pedido</h1>
+
+        <details open>
+            <summary>Massas</summary>
+            <div class="card-container" id="Massas"></div>
+        </details>
+        
+          <details open>
+            <summary>Pizza </summary>
+            <div class="card-container" id="Pizza"></div>
+        </details>
+
+        <details open> 
+          <summary>Bebidas </summary>
+          <div class="card-container" id="drinks"></div>
+
+        </details>
+
+        <details open> 
+          <summary>Sobremesas </summary>
+          <div class="card-container" id="Sobremesas"></div>
+
+        </details>
+
+        <div class="options">
+            <label class="quickOrder">
+                <input type="checkbox" id="fastPickup"> Retirada mais rápida (+$5)
+            </label>
+        </div>
+
+        <div>
+    <label for="nomeCliente">Nome do Cliente:</label>
+    <input type="text" id="nomeCliente" placeholder="Digite seu nome" required>
+        </div>
+
+        <h2>Pedido Selecionado</h2>
+        <table id="orderTable">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Preço</th>
+                    <th>Qtd</th>
+                    <th>Subtotal</th>
+                    <th>Remover</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <h3 id="total">Total: $0.00</h3>
+
+        <button id="confirmButton">Confirmar Pedido</button>
+        <div class="confirmation" id="confirmation"></div>
+    </div>
+   </main>
+   
+    <footer class="footer">
+    <div class="footer-text">
+      <span class="copyright">&COPY; 2025 Fila Online</span>
+      <span class="rights">Todos os direitos reservados</span>
+    </div>
+  </footer>
+
+    <script src="pedido script.js"></script>
+</body>
+</html>

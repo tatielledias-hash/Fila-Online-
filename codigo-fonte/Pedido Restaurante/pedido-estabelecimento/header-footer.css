@@ -1,0 +1,95 @@
+body {
+  /* background: linear-gradient(135deg, #58aaff, #0092ff); */
+  background: #9fcefc;
+  background: linear-gradient(to left,rgba(159, 206, 252, 1) 0%, rgba(82, 153, 247, 1) 53%, rgba(37, 115, 217, 1) 100%);
+}
+
+/* HEADER */
+header {
+  /* background-color: #1971b9; */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+}
+
+.logo {
+  width: 60px; /* Se for so a imagem */
+  /* width: 100px; */ /* Se for logo + nome */
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav a {
+  color: white;
+  font-size: 1em;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: 0.1s;
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  height: 3px;
+  width: 100%;
+  left: 0;
+  background: white;
+  display: block;
+  position: absolute;
+  transition: 0.3s;
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: bottom center;
+}
+
+.nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.login-btn {
+  background-color: #eaf3fb;
+  color: #1e73be;
+  border: none;
+  padding: 8px 20px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+.login-btn:hover {
+  background-color: white;
+}
+/* FIM HEADER */
+
+/* FOOTER */
+.footer {
+  background-color: #cde3f7;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 12px;
+  color: #333;
+}
+
+.footer-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.copyright {
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  margin-top: 10px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.rights {
+  font-size: 0.8rem;
+  margin-top: 10px;
+}
+/* FIM FOOTER */

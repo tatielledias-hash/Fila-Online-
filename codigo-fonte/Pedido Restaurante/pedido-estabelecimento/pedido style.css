@@ -1,0 +1,185 @@
+main {
+    flex: 1;
+    display: flex;
+        justify-content: center;
+        align-items: center; 
+}
+/* body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+} */
+
+.container {
+    width: 70%;
+    margin: auto;
+    margin-bottom: 30px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+label[for="nomeCliente"] {
+  font-weight: bold;          
+  font-size: 18px;            
+  color: #222;               
+  margin-top: 10px;           
+  display: block;             
+}
+
+#nomeCliente {
+  font-weight: bold;           
+  border: 2px solid #1d3d94;  
+  border-radius: 8px;          
+  padding: 12px;               
+  font-size: 16px;             
+  width: 100%;                 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  transition: 0.3s; 
+             
+}
+
+#nomeCliente:focus {
+  border-color: #1d3d94;       
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  outline: none;               
+}          
+
+h1{
+text-align: center;
+margin-bottom: 15px;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+.menu-section {
+    margin-bottom: 25px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+details {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 5.5px solid #1e3a8a;
+  overflow: hidden;
+  padding: 15px;
+}
+
+summary {
+  background-color: rgba(255, 255, 255, 0.507);
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 1.3rem;
+  padding: 20px 20px;
+  position: relative;
+}
+
+.card {
+    flex: 1 1 150px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card.selected {
+    border: 2px solid #28a745;
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.card h4 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.options {
+    margin: 20px 0;
+}
+
+.quickOrder {
+    font-weight: bold;           
+    font-size: 20px;             
+    color: #ffffff;              
+    background-color: #1e3a8a;   
+    padding: 10px 15px;          
+    border-radius: 8px;          
+    display: inline-block;       
+    cursor: pointer;             
+    transition: transform 0.2s;  
+}
+
+.quickOrder:hover {
+    transform: scale(1.05);      
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.confirmation {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e9ecef;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+input[type="number"] {
+    width: 50px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+    }
+}
