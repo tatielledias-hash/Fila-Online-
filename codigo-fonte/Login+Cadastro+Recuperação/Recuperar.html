@@ -8,19 +8,25 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="header-footer.css">
 </head>
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <p id="popup-text"></p>
+    <button id="popup-btn">OK</button>
+  </div>
+</div>
 <body>
 <header>
         <div class="logo">
-      <a href="#inicio">
+      <a href="../Página Inicial + Fila/index.html">
         <img src="logo-no_bg.png" alt="LOGO">
       </a>
     </div>
 
     <nav class="nav">
-      <a href="fila.html">Fila</a>
+      <a href="../Página Inicial + Fila/fila.html">Fila</a>
       <a href="#pedido">Pedido</a>
-      <a href="#cardapio">Cardápio</a>
-      <button onclick="location.href='index.html'" class="login-btn">Login</button>
+      <a href="../Cardápio/cardapio.html">Cardápio</a>
+      <button onclick="location.href='login.html'" class="login-btn">Login</button>
     </nav>
 
    </header>
@@ -38,7 +44,7 @@
       <button type="submit" class="btn">Enviar link</button>
 
       <div class="links">
-        <a href="index.html">Voltar ao login</a>
+        <a href="login.html">Voltar ao login</a>
       </div>
     </form>
   </div>
@@ -49,5 +55,6 @@
       <span class="rights">Todos os direitos reservados</span>
     </div>
   </footer>
+  <script src="Recuperar.js"></script>
 </body>
 </html>

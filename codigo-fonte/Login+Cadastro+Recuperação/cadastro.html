@@ -11,16 +11,16 @@
 <body>
 <header>
         <div class="logo">
-      <a href="#inicio">
+      <a href="../Página Inicial + Fila/index.html">
         <img src="logo-no_bg.png" alt="LOGO">
       </a>
     </div>
 
     <nav class="nav">
-      <a href="fila.html">Fila</a>
+      <a href="../Página Inicial + Fila/fila.html">Fila</a>
       <a href="#pedido">Pedido</a>
-      <a href="#cardapio">Cardápio</a>
-      <button onclick="location.href='index.html'" class="login-btn">Login</button>
+      <a href="../Cardápio/cardapio.html">Cardápio</a>
+      <button onclick="location.href='login.html'" class="login-btn">Login</button>
     </nav>
 
    </header>
@@ -35,25 +35,25 @@
       </div>
 
       <div class="input-group">
-        <label for="telefone">E-mail</label>
-        <input type="tel" id="telefone" required placeholder="exemplo@dominio.com">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" required placeholder="exemplo@dominio.com">
       </div>
 
       <div class="input-group">
-        <label for="cpf">Senha</label>
-        <input type="text" id="cpf" required placeholder="Crie uma senha">
+       <label for="senha">Senha</label>
+      <input type="password" id="senha" required placeholder="Crie uma senha">
       </div>
 
       <div class="input-group">
-        <label for="email">Confirme sua senha</label>
-        <input type="email" id="email" required placeholder="Confirme a senha">
+        <label for="confirmarSenha">Confirmar senha</label>
+        <input type="password" id="confirmarSenha" required placeholder="Confirme sua senha">
       </div>
 
       
       <button type="submit" class="btn">Registrar</button>
-
+      
       <div class="links">
-        <a href="index.html">Já possui conta? Fazer login</a>
+        <a href="login.html">Já possui conta? Fazer login</a>
       </div>
     </form>
   </div>
@@ -64,6 +64,7 @@
       <span class="rights">Todos os direitos reservados</span>
     </div>
   </footer>
+  <script src="cadastro.js"></script>
 </body>
 </html>
 

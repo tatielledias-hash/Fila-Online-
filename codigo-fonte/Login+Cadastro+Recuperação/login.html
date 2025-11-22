@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Cliente ou Estabelecimento</title>
+
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header-footer.css">
+  <link rel="stylesheet" href="login.css">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+        <div class="logo">
+      <a href="../Página Inicial + Fila/index.html">
+        <img src="logo-no_bg.png" alt="LOGO">
+      </a>
+    </div>
+
+    <nav class="nav">
+      <a href="../Página Inicial + Fila/fila.html">Fila</a>
+      <a href="#pedido">Pedido</a>
+      <a href="../Cardápio/cardapio.html">Cardápio</a>
+      <button onclick="location.href='login.html'" class="login-btn">Login</button>
+    </nav>
+
+   </header>
+
+  <main>
+    <div class="login-container">
+
+      <!-- Toggle Buttons -->
+      <div class="toggle-container">
+        <div class="toggle-wrapper">
+          <button class="toggle-btn active" id="btn-cliente" onclick="selectUserType('cliente')">
+            Cliente
+          </button>
+          <button class="toggle-btn" id="btn-estabelecimento" onclick="selectUserType('estabelecimento')">
+            Estabelecimento
+          </button>
+        </div>
+      </div>
+
+      <!-- Login Card -->
+      <div class="login-card">
+        <div class="login-header">
+          <h1>LOGIN</h1>
+          <p>Entrando como: <span id="user-type-display">Cliente</span></p>
+        </div>
+
+        <form class="login-form" id="login-form">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Senha</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+          </div>
+
+          <div class="forgot-password">
+            <a href="Recuperar.html">Esqueceu a senha?</a>
+            <a href="cadastro.html">Cadastre-se</a>
+          </div>
+
+          <button type="submit" class="entrar-btn">Entrar</button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-text">
+      <span class="copyright">&COPY; 2025 Fila Online</span>
+      <span class="rights">Todos os direitos reservados</span>
+    </div>
+  </footer>
+
+  <script src="login.js"></script>
+</body>
+
+</html>
