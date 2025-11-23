@@ -257,14 +257,20 @@ function atualizarCarrinho() {
       "</div></div>";
     
     totalContainer.innerHTML = htmlResumo;
-  } else {
-    totalContainer.innerHTML =
-      "<span>Total:</span>" +
-      "<strong>R$ " + total.toFixed(2).replace(".", ",") + "</strong>";
-  }
+  
+    
+  } else {
+    totalContainer.innerHTML =
+      "<span>Total:</span>" +
+      "<strong>R$ " + total.toFixed(2).replace(".", ",") + "</strong>";
+  }
+  
+  
+  return total; 
 }
 
 const botoesAdicionar = document.querySelectorAll(".adicionar");
+
 
 botoesAdicionar.forEach(function (botao) {
   botao.addEventListener("click", function () {
@@ -280,98 +286,117 @@ btnAplicarCupom.addEventListener("click", aplicarCupom);
 
 // POPUP
 btnPedido.addEventListener("click", function () {
-  if (carrinho.length === 0) {
-    alert("Seu carrinho está vazio! Adicione itens antes de fechar o pedido.");
-    return;
-  }
+  if (carrinho.length === 0) {
+    alert("Seu carrinho está vazio! Adicione itens antes de fechar o pedido.");
+    return;
+  }
 
-  /*const inputCliente = document.getElementById("nomeCliente");
-  const nomeCliente = inputCliente.value.trim() || "Cliente";
+    const totalPedido = atualizarCarrinho(); 
 
-  if (inputCliente.value.trim() ===""){
-    alert("Digite o nome para finalizar o pedido.");
-    return;
-  }*/
+    const valorTotalPopup = document.getElementById("valor-total");
 
-  popupPagamento.style.display = "flex";
-});
-
-btnPagar.addEventListener("click", function () {
-  const inputCliente = document.getElementById("nomeCliente");
-  const nomeCliente = inputCliente.value.trim() || "Cliente"; 
-  const temPrioridade = document.getElementById("prioridade").checked;
+    valorTotalPopup.textContent = totalPedido.toFixed(2).replace(".", ",");
   
-  if (inputCliente.value.trim() ===""){
-    alert("Digite o nome para finalizar o pedido.")
-  }
-
-  let subtotal = carrinho.reduce(function (acc, item) {
-    return acc + item.preco * item.qtd;
-  }, 0);
-
-  let totalPedido = subtotal;
-  let descontoAplicado = 0;
-  
-// NOVO
-  if (temPrioridade) {
-    totalPedido = totalPedido + valorTaxaPrioridade;
-  }
-
-  if (cupomAplicado) {
-    descontoAplicado = (subtotal * cupomAplicado.desconto) / 100;
-    totalPedido = totalPedido - descontoAplicado;
-  }
-
-  const novoPedido = {
-    id: Date.now(),
-    cliente: nomeCliente,
-    itens: carrinho.map(function (item) {
-      return {
-        nome: item.nome,
-        qtd: item.qtd,
-        preco: item.preco,
-      };
-    }),
-    prioridade: temPrioridade,
-    valorTaxaPrioridade: temPrioridade ? valorTaxaPrioridade : 0,
-    status: "aguardando",
-    subtotal: subtotal,
-    cupom: cupomAplicado
-      ? {
-          codigo: cupomAplicado.codigo,
-          desconto: cupomAplicado.desconto,
-          valor: descontoAplicado,
-        }
-      : null,
-    total: totalPedido,
-    dataHora: new Date().toISOString(),
-  };
-
-  const pedidos = JSON.parse(localStorage.getItem("pedidos")) || [];
-  pedidos.push(novoPedido);
-  localStorage.setItem("pedidos", JSON.stringify(pedidos));
-
-  meuPedidoId = novoPedido.id;
-  localStorage.setItem("meuPedidoId", meuPedidoId);
-
-  popupPagamento.style.display
-  popupPagamento.style.display = "none";
-  pagRealizado.style.display = "flex";
+    popupPagamento.style.display = "flex";
 });
 
-pagRealizado.addEventListener("click", function () {
-  pagRealizado.style.display = "none";
+btnPagar.addEventListener("click", function (event) { 
+    event.preventDefault(); 
 
-  carrinho = [];
-  salvarCarrinho();
-  resetarCupom();
-  document.getElementById("nomeCliente").value="";
-  document.getElementById("prioridade").checked=false
-  checkboxPrioridade();
-  atualizarCarrinho();
+    const inputCliente = document.getElementById("nomeCliente");
+    const nomeCliente = inputCliente.value.trim() || "Cliente"; 
+    const temPrioridade = document.getElementById("prioridade").checked;
+    
+    if (inputCliente.value.trim() ===""){
+        alert("Digite o nome para finalizar o pedido.");
+        return; 
+    }
 
-  return;
+    // CAPTURA O MÉTODO DE PAGAMENTO SELECIONADO
+    const formPagamento = document.getElementById("form-pagamento");
+    const pagamentoSelecionado = formPagamento.querySelector('input[name="pagamento"]:checked');
+    
+    let tipoPagamento = "Não Especificado";
+    if (pagamentoSelecionado) {
+        tipoPagamento = pagamentoSelecionado.value.toUpperCase();
+    } else {
+        alert("Por favor, selecione uma forma de pagamento (PIX, CRÉDITO ou DÉBITO).");
+        return; 
+    }
+
+    let subtotal = carrinho.reduce(function (acc, item) {
+        return acc + item.preco * item.qtd;
+    }, 0);
+
+    let totalPedido = subtotal;
+    let descontoAplicado = 0;
+    
+    if (temPrioridade) {
+        totalPedido = totalPedido + valorTaxaPrioridade;
+    }
+
+    if (cupomAplicado) {
+        descontoAplicado = (subtotal * cupomAplicado.desconto) / 100;
+        totalPedido = totalPedido - descontoAplicado;
+    }
+
+    const novoPedido = {
+        id: Date.now(),
+        cliente: nomeCliente,
+        itens: carrinho.map(function (item) {
+            return {
+                nome: item.nome,
+                qtd: item.qtd,
+                preco: item.preco,
+            };
+        }),
+        prioridade: temPrioridade,
+        valorTaxaPrioridade: temPrioridade ? valorTaxaPrioridade : 0,
+        status: "aguardando",
+        subtotal: subtotal,
+        cupom: cupomAplicado
+            ? {
+                codigo: cupomAplicado.codigo,
+                desconto: cupomAplicado.desconto,
+                valor: descontoAplicado,
+            }
+            : null,
+        total: totalPedido,
+        dataHora: new Date().toISOString(),
+    };
+
+    const pedidos = JSON.parse(localStorage.getItem("pedidos")) || [];
+    pedidos.push(novoPedido);
+    localStorage.setItem("pedidos", JSON.stringify(pedidos));
+
+    meuPedidoId = novoPedido.id;
+    localStorage.setItem("meuPedidoId", meuPedidoId);
+
+    // 🚨 1. ALERTA DE PAGAMENTO REALIZADO COM SUCESSO
+    alert(`Pagamento via ${tipoPagamento} realizado com sucesso!`);
+
+    // 🚨 2. FECHA O POPUP DE PAGAMENTO E ABRE O DE SUCESSO
+    popupPagamento.style.display = "none";
+    pagRealizado.style.display = "flex";
 });
+
+btnPagRealizado.addEventListener("click", function () {
+    // 1. Fecha o popup de sucesso
+    pagRealizado.style.display = "none";
+
+    // 2. RESETA O CARRINHO E DADOS LOCAIS
+    carrinho = [];
+    salvarCarrinho();
+    resetarCupom();
+    document.getElementById("nomeCliente").value = "";
+    document.getElementById("prioridade").checked = false;
+    
+    // ATUALIZA A EXIBIÇÃO DO CARRINHO
+    atualizarCarrinho();
+
+    
+});
+
 
 //NOTIFIÇÕES
 if (btnFecharPedidoPronto) {

@@ -287,48 +287,6 @@ summary {
   background-color: #1e40af;
 }
 
-/* POPUP PAGAMENITO */
-.popup-pagamento {
-  display: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
-  justify-content: center;
-  align-items: center;
-  z-index: 999;
-  animation: fadeIn 0.3s ease;
-}
-
-.pag-content {
-  background: white;
-  width: 50%;
-  height: 500px;
-  padding: 30px 40px;
-  border-radius: 20px;
-  text-align: center;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-  animation: scaleUp 0.3s ease;
-}
-
-.pag-content h3 {
-  color: #154a8a;
-  font-size: 1.3rem;
-  margin-bottom: 10px;
-}
-
-.pag-content button {
-  background-color: #154a8a;
-  color: white;
-  border: none;
-  padding: 10px 25px;
-  border-radius: 8px;
-  font-weight: 600;
-  transition: all 0.3s ease;
-}
-
 /* POPUP PAGAMENITO FEIO */
 .pagamento-realizado {
   display: none;
@@ -359,13 +317,8 @@ summary {
   margin-bottom: 10px;
 }
 
-.pagamento-feito p {
-  color: #444;
-  font-size: 0.95rem;
-  margin-bottom: 20px;
-}
-
 .pagamento-feito button {
+  margin-top: 10px;
   background-color: #154a8a;
   color: white;
   border: none;
