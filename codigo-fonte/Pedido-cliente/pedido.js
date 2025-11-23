@@ -9,6 +9,7 @@ const precos = {
   "Pizza Diavlo": 18.0,
   "Vinho Tinto da Casa": 15.0,
   "Aperol Spritz": 12.0,
+  "Cerveja":10.0,
   "Suco Natural de Laranja": 6.0,
   Água: 4.0,
   Refrigerante: 6.0,
