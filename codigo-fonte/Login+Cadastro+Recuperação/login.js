@@ -30,9 +30,10 @@ function handleLogin(event) {
   event.preventDefault();
 
   if (userType === "cliente") {
-    window.location.href = "../index.html";
+    window.location.href = "../pagina-inicial+fila/index.html";
   } else {
-    window.location.href = "../index-estabelecimento.html";
+    window.location.href =
+      "../pagina-inicial+fila_Estabelecimento/index-estabelecimento.html";
   }
 }
 
