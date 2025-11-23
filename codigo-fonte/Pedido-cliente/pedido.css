@@ -1,0 +1,473 @@
+/* TELA DO PEDIDO */
+
+details {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 2.5px solid #1e3a8a;
+  overflow: hidden;
+}
+
+summary {
+  background-color: rgba(255, 255, 255, 0.507);
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 1.3rem;
+  padding: 15px 20px;
+  position: relative;
+}
+
+.title-order {
+  text-align: center;
+  color: #fff;
+  margin-top: 5rem;
+  letter-spacing: 1.2px;
+}
+
+.line {
+  margin: auto;
+  width: 100px;
+  margin-top: 10px;
+  height: 5px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 5px;
+}
+
+.pedido-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 60px 0;
+}
+
+/* CARDÁPIO (ESQUERDA) */
+
+.cardapio {
+  width: 55%;
+}
+
+.itens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.507);
+  border-radius: 0 0 12px 12px;
+}
+
+.item-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}
+
+.item-card h3 {
+  color: #ffcc00;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.item-card p {
+  color: #374151;
+  font-weight: bold;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.item-card span {
+  display: block;
+  font-weight: bold;
+  font-size: 0.8rem;
+}
+
+.item-card button {
+  background-color: white;
+  border: 1px solid #2563eb;
+  border-radius: 5px;
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #2563eb;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.adicionar {
+  margin-top: 15px;
+}
+
+.item-card button:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/*----------------------------------*/
+
+/* CARRINHO */
+
+.carrinho {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.carrinho h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.produto {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nome,
+.preco {
+  font-weight: bold;
+  color: #1e3a8a;
+  letter-spacing: 1.5px;
+}
+
+.acoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.qtd-container {
+  display: flex;
+  gap: 10px;
+}
+
+.menos,
+.mais {
+  color: #2563eb;
+  font-weight: 700;
+  padding-left: 5px;
+}
+
+.qtd {
+  font-weight: 500;
+  color: #111827;
+}
+
+.remover {
+  padding-right: 5px;
+  color: rgb(161, 21, 21);
+}
+
+.lista-pedido {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.lista-pedido li {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.5rem 0;
+  color: #374151;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-top: 2rem;
+}
+
+/*Nome Cliente */
+.Nome-pedido{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.Nome-pedido input{
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #5793db;
+  border-radius: 6px;
+}
+
+/* CUPOM */
+.cupom {
+  margin-top: 1rem;
+}
+
+.cupom-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.cupom-input input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #5793db;
+  border-radius: 6px;
+}
+
+.cupom-input button {
+  background: #2563eb;
+  color: #ffcc00;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.cupom-input button:hover {
+  background-color: #1e40af;
+}
+
+/* Checkbox prioridade*/
+.prioridade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  gap: 5px;
+  margin-bottom: 30px;
+}
+
+.prioridade-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.prioridade-top label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0d1b2a;
+}
+
+.prioridade p {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  margin: 0;
+}
+
+/* BOTÃO FINALIZAR */
+.btn-fechar {
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-fechar:hover {
+  background-color: #1e40af;
+}
+
+/* POPUP PAGAMENITO */
+.popup-pagamento {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+.pag-content {
+  background: white;
+  width: 50%;
+  height: 500px;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: scaleUp 0.3s ease;
+}
+
+.pag-content h3 {
+  color: #154a8a;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.pag-content button {
+  background-color: #154a8a;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* POPUP PAGAMENITO FEIO */
+.pagamento-realizado {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+.pagamento-feito {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: scaleUp 0.3s ease;
+}
+
+.pagamento-feito h3 {
+  color: #158a30;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.pagamento-feito p {
+  color: #444;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.pagamento-feito button {
+  background-color: #154a8a;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* ===== POPUP ===== */
+.popup {
+  display: none; /* escondido inicialmente */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: scaleUp 0.3s ease;
+}
+
+.popup-content h3 {
+  color: #154a8a;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.popup-content p {
+  color: #444;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.popup-content button {
+  background-color: #154a8a;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.popup-content button:hover {
+  opacity: 0.9;
+}
+
+/* animações suaves */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* FIM TELA DO PEDIDO */
+
+/*----------------------------------*/
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+  .pedido-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .cardapio,
+  .carrinho {
+    width: 85%;
+  }
+}
+
+@media (max-width: 400px) {
+  .cardapio,
+  .carrinho {
+    width: 95%;
+  }
+}
