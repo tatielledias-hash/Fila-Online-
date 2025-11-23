@@ -14,8 +14,7 @@ header {
   padding: 15px 80px;
 }
 
-.logo {
-  background-image: url("Imagem/logo.png");
+.logo { 
   width: 60px; /* Se for so a imagem */
   /* width: 100px; */ /* Se for logo + nome */
 }

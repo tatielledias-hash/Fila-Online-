@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Estabelecimento</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="headerfooter.css">
+  <link rel="stylesheet" href="pedido-estabelecimento.css">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <a href="../pagina-inicial+fila_Estabelecimento/index-estabelecimento.html">
+        <img src="logo.png" alt="LOGO">
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="../pagina-inicial+fila_Estabelecimento/fila-estabelecimento.html" class="active">Fila</a>
+      <a href="pedido-estabelecimento.html">Pedidos</a>
+      <a href="../Cupom de Desconto/cupom.html">Promoções</a>
+      <button class="login-btn" onclick="location.href='../pagina-inicial+fila/index.html'">Sair</button>
+    </nav>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="pedidos-container">
+    <section class="pedidos-card">
+      <h2>Gerenciamento de Pedidos</h2>
+
+      <table class="tabela-pedidos">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Pedido</th>
+            <th>Total</th>
+            <th>Prioridade</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody id="lista-pedidos">
+          <!-- Quando tem pedido -->
+          <tr class="linha-pedido">
+            <td class="td-cliente"></td>
+            <td class="td-itens">
+              <div class="lista-itens">
+                <ul></ul>
+              </div>
+            </td>
+            <td class="td-total"></td>
+            <td class="td-prioridade"></td>
+            <td class="td-status">
+              <select class="select-status">
+                <option value="aguardando">Aguardando</option>
+                <option value="em-preparo">Em Preparo</option>
+                <option value="pronto">Pronto</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p id="sem-pedidos" class="mensagem-vazia">Nenhum pedido no momento...</p>
+
+      <div class="acoes-gerais">
+        <button id="btnAtualizar" class="btn-acao">
+          <i class="fa-solid fa-rotate"></i> Atualizar Pedidos
+        </button>
+        <button id="btnLimpar" class="btn-limpar">
+          <i class="fa-solid fa-trash"></i> Limpar Tudo
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-text">
+      <span class="copyright">&copy; 2025 Fila Online</span>
+      <span class="rights">Todos os direitos reservados</span>
+    </div>
+  </footer>
+
+  <script src="pedido-estabelecimento.js"></script>
+
+</body>
+
+</html>
