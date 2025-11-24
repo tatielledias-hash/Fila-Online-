@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Fazer Pedido</title>
 
   <link rel="stylesheet" href="reset.css">
   <link rel="stylesheet" href="header-footer.css">
@@ -228,8 +228,8 @@
       </div>
 
       <div class="Nome-pedido">
-          <label for="nomeCliente">Nome do Cliente:</label>
-          <input type="text" id="nomeCliente" placeholder="Digite seu nome" required>
+        <label for="nomeCliente">Nome do Cliente:</label>
+        <input type="text" id="nomeCliente" placeholder="Digite seu nome" required>
       </div>
 
       <div class="cupom">
@@ -256,15 +256,15 @@
 
     <!-- POPUP PAGAMENTO (RICARDO)-->
 
-    <div class="popup-pagamento" id="popupPagamento"> 
+    <div class="popup-pagamento" id="popupPagamento">
       <div class="container">
         <div class="payment-box">
           <h2 class="titulo">PAGAMENTO</h2>
-  
+
           <div class="valor">
             <span>R$ <span id="valor-total">XX,XX</span></span>
           </div>
-  
+
           <form id="form-pagamento">
             <label class="opcao">
               <input type="radio" name="pagamento" value="pix" /> PIX
@@ -275,16 +275,20 @@
             <label class="opcao">
               <input type="radio" name="pagamento" value="debito" /> DÉBITO
             </label>
-  
+
             <button type="submit" id="btnPagar">Pagar</button>
           </form>
-  
+
           <div class="bandeiras">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNfhnIiaVwvtOoVBbig5qBEAPbkoTXWFztkw&s">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Elo_card_association_logo_-_black_text.svg/1024px-Elo_card_association_logo_-_black_text.svg.png">
-            <img src="https://e7.pngegg.com/pngimages/397/885/png-clipart-logo-mastercard-product-font-mastercard-text-orange.png">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/American_Express_logo_%282018%29.svg/2052px-American_Express_logo_%282018%29.svg.png">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hipercard_logo.svg/2000px-Hipercard_logo.svg.png">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Elo_card_association_logo_-_black_text.svg/1024px-Elo_card_association_logo_-_black_text.svg.png">
+            <img
+              src="https://e7.pngegg.com/pngimages/397/885/png-clipart-logo-mastercard-product-font-mastercard-text-orange.png">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/American_Express_logo_%282018%29.svg/2052px-American_Express_logo_%282018%29.svg.png">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hipercard_logo.svg/2000px-Hipercard_logo.svg.png">
           </div>
         </div>
       </div>
@@ -295,7 +299,7 @@
     <div id="pagRealizado" class="pagamento-realizado">
       <div class="pagamento-feito">
         <h3>Seu pagamento foi realizado com sucesso!</h3>
-           <button id="btnPagRealizado">OK</button>
+        <button id="btnPagRealizado">OK</button>
       </div>
     </div>
 

@@ -1,11 +1,17 @@
 const form = document.querySelector(".fila-form");
 const mensagemBox = document.querySelector(".mensagem-fila");
+const popupPagamento = document.getElementById("popupPagamento");
+const formPagamento = document.getElementById("form-pagamento");
+const btnPagar = document.getElementById("btnPagar");
+const valorTotalPopup = document.getElementById("valor-total");
 
 // Guarda o nome do cliente atual
 let nomeDoClienteAtual = localStorage.getItem("clienteAtual") || null;
 
 const tempoPorGrupo = 4;
-let filaAtual = 0;
+const taxaPrioridade = 10.0;
+
+let dadosCliente = null;
 
 // Envio do formulário
 form.addEventListener("submit", (event) => {
@@ -20,17 +26,78 @@ form.addEventListener("submit", (event) => {
     return;
   }
 
-  // Guarda o nome do cliente globalmente e no localStorage
+  // Se prioridade estiver marcada, abre o popup de pagamento
+  if (prioridade) {
+    dadosCliente = {
+      nome: nome,
+      pessoas: pessoas,
+      prioridade: prioridade,
+    };
+
+    valorTotalPopup.textContent = taxaPrioridade.toFixed(2).replace(".", ",");
+
+    popupPagamento.style.display = "flex";
+  } else {
+    adicionarNaFila(nome, pessoas, prioridade);
+  }
+});
+
+// Clicar em oagar
+btnPagar.addEventListener("click", function (event) {
+  event.preventDefault();
+
+  const pagamentoSelecionado = formPagamento.querySelector(
+    'input[name="pagamento"]:checked'
+  );
+
+  if (!pagamentoSelecionado) {
+    alert(
+      "Por favor, selecione uma forma de pagamento (PIX, CRÉDITO ou DÉBITO)."
+    );
+    return;
+  }
+
+  const tipoPagamento = pagamentoSelecionado.value.toUpperCase();
+
+  alert(
+    `Pagamento de R$ ${taxaPrioridade
+      .toFixed(2)
+      .replace(".", ",")} via ${tipoPagamento} realizado com sucesso!`
+  );
+
+  popupPagamento.style.display = "none";
+
+  if (dadosCliente) {
+    adicionarNaFila(
+      dadosCliente.nome,
+      dadosCliente.pessoas,
+      dadosCliente.prioridade
+    );
+    dadosCliente = null;
+  }
+
+  formPagamento.reset();
+});
+
+// Salvar cliente na fila
+function adicionarNaFila(nome, pessoas, prioridade) {
   nomeDoClienteAtual = nome;
   localStorage.setItem("clienteAtual", nomeDoClienteAtual);
 
-  // Recupera a fila existente
   let fila = JSON.parse(localStorage.getItem("fila")) || [];
 
-  // Simulação da posição — a real será ajustada após a inserção
-  let posicao = prioridade ? 1 : fila.length + 1;
+  if (fila === null) {
+    fila = [];
+  }
 
-  // Calcula o tempo estimado inicial
+  let posicao = 0;
+
+  if (prioridade === true) {
+    posicao = 1;
+  } else {
+    posicao = fila.length + 1;
+  }
+
   let gruposAntes = posicao - 1;
   let tempoEstimado = gruposAntes * tempoPorGrupo;
 
@@ -38,27 +105,24 @@ form.addEventListener("submit", (event) => {
   else if (pessoas >= 3) tempoEstimado += 4;
   else tempoEstimado += 2;
 
-  // Cria o novo cliente
   const novoCliente = {
     nome,
     pessoas,
     prioridade,
     posicao,
     tempo: tempoEstimado,
+    pagou: prioridade,
   };
 
-  // Adiciona o cliente na posição certa
   if (prioridade) {
-    fila.unshift(novoCliente); // prioridade vai pro topo da fila
+    fila.unshift(novoCliente);
   } else {
-    fila.push(novoCliente); // normal vai pro final da fila
+    fila.push(novoCliente);
   }
 
-  // Atualiza posições e tempos estimados
   fila.forEach((c, i) => {
     c.posicao = i + 1;
 
-    // recalcula o tempo com base na nova posição
     let gruposAntes = i;
     let novoTempo = gruposAntes * tempoPorGrupo;
 
@@ -69,10 +133,8 @@ form.addEventListener("submit", (event) => {
     c.tempo = novoTempo;
   });
 
-  // Salva fila atualizada
   localStorage.setItem("fila", JSON.stringify(fila));
 
-  // Exibe o card de confirmação
   const nomeSpan = document.getElementById("nome-cliente");
   const posicaoSpan = document.getElementById("posicao");
   const tempoSpan = document.getElementById("tempo");
@@ -81,13 +143,18 @@ form.addEventListener("submit", (event) => {
   nomeSpan.textContent = nome;
   posicaoSpan.textContent = novoCliente.posicao;
   tempoSpan.textContent = novoCliente.tempo;
-  prioridadeMsg.style.display = prioridade ? "block" : "none";
+
+  if (prioridade === true) {
+    prioridadeMsg.style.display = "block";
+  } else {
+    prioridadeMsg.style.display = "none";
+  }
 
   document.getElementById("card").style.display = "block";
   mensagemBox.classList.add("show");
 
   form.reset();
-});
+}
 
 // Ver se o cliente foi chamado
 setInterval(() => {
@@ -105,13 +172,14 @@ setInterval(() => {
 
     cardConfirmacao.style.display = "none";
 
-    // Fecha o popup ao clicar em OK
     const btnFechar = document.getElementById("btnFecharPopup");
     btnFechar.addEventListener("click", () => {
       popup.style.display = "none";
+
+      nomeDoClienteAtual = null;
+      localStorage.removeItem("clienteAtual");
     });
 
-    // Remove o cliente chamado do localStorage
     localStorage.removeItem("clienteChamado");
   }
 }, 2000);
