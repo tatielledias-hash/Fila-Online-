@@ -1,12 +1,15 @@
 body {
-  /* background: linear-gradient(135deg, #58aaff, #0092ff); */
   background: #9fcefc;
-  background: linear-gradient(to left,rgba(159, 206, 252, 1) 0%, rgba(82, 153, 247, 1) 53%, rgba(37, 115, 217, 1) 100%);
+  background: linear-gradient(
+    to left,
+    rgba(159, 206, 252, 1) 0%,
+    rgba(82, 153, 247, 1) 53%,
+    rgba(37, 115, 217, 1) 100%
+  );
 }
 
 /* HEADER */
 header {
-  /* background-color: #1971b9; */
   color: white;
   display: flex;
   justify-content: space-between;
@@ -14,9 +17,8 @@ header {
   padding: 15px 80px;
 }
 
-.logo { 
-  width: 60px; /* Se for so a imagem */
-  /* width: 100px; */ /* Se for logo + nome */
+.logo {
+  width: 60px;
 }
 
 .nav {
@@ -67,14 +69,12 @@ header {
 
 /* FOOTER */
 .footer {
-  background-color: #cde3f7;
+  background-color: #cde3f784;
   text-align: center;
   padding: 10px 0;
   font-size: 12px;
   color: #333;
 }
-
-
 
 .footer-text {
   display: flex;
@@ -95,3 +95,44 @@ header {
   margin-top: 10px;
 }
 /* FIM FOOTER */
+
+/*-----------------*/
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+  header {
+    padding: 15px 40px;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .nav a {
+    font-size: 0.95em;
+  }
+
+  .login-btn {
+    padding: 6px 16px;
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 10px 20px;
+  }
+
+  .logo {
+    width: 50px;
+    flex-shrink: 0;
+  }
+
+  .nav {
+    gap: 10px;
+  }
+
+  .login-btn {
+    padding: 6px 14px;
+    font-size: 0.9em;
+  }
+}
