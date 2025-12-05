@@ -1,29 +1,22 @@
 message: Please cite this software using these metadata.
-title:
+title: Fila Online – Sistema de Fila Online e Pedidos para Retirada
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
+  - family-names: Gouveia
+    given-names: Fernanda
+  - family-names: Silva
+    given-names: Guilherme  
+  - family-names: Liberato
+    given-names: Ricardo
+  - family-names: Fernandes
+    given-names: Ttielle
   - name-suffix: Professor
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
-  - name-suffix: Professor
-    affiliation: PUC Minas
-    family-names: 
-    given-names: 
+    family-names: Alberto Ferreira Gomes
+    given-names: Luiz
 keywords:
-  - 
-  - 
-repository-code: 
+  - fila online
+  - pedido online
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-2-e1-proj-web-t11-pmv-ads-2025-2-e1-filaonline-t11
 version: 1.0.0
-date-released: 2023-10-31
+
+date-released: 2025-12-5
