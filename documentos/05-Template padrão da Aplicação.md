@@ -8,8 +8,6 @@ O layout padrão do site foi construído com as linguagens de marcação HTML e 
 
 `1º semestre/2025`
 
-O Fila Online é uma aplicação web que facilita o atendimento em restaurantes, permitindo que clientes entrem na fila digitalmente, informem o tamanho da mesa, acompanhem sua posição em tempo real e sejam avisados quando sua vez estiver chegando. Isso elimina a necessidade de esperar em filas físicas e torna a experiência mais prática e confortável.
-
 ## Elementos Padrões
 
 As páginas terão como elementos Uma parte para o login um header rapido e pratico do estabelecimento um painel do estabelecimento para localizar o pedido também uma parte para colocar algum cupom de desconto e a logotipo.
@@ -32,7 +30,3 @@ amarelo - #ffcc00
 
 # Logotipo
 
-
-# Apresentação
-
-* <a href="apresentacao/README.md">Apresentação do Projeto</a>
