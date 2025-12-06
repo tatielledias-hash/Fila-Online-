@@ -40,3 +40,4 @@ As páginas terão como elementos Uma parte para o login um header rapido e prat
 
 # Logotipo
 
+O **logotipo** é um dos elementos centrais da identidade da marca. A **composição geométrica em camadas** transmite a ideia de dinamismo, organização e movimento, enquanto o **símbolo circular superior** adiciona um toque de identidade e modernidade. O **visual clean** reforça uma **estética jovem, tecnológica e urbana**, alinhada a marcas que valorizam inovação e presença marcante.
