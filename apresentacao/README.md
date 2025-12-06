@@ -12,4 +12,4 @@
 
 ## Hospedagem
 
-[Adicione o endereço eletrônico público onde o site encontra-se hospedado.]
+[Site Fila Onlie](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-2-e1-proj-web-t11-pmv-ads-2025-2-e1-filaonline-t11/codigo-fonte/pagina-inicial+fila/index.html)
