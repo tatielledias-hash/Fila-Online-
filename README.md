@@ -37,7 +37,7 @@ Para os estabelecimentos, a aplicação oferece um painel de controle que organi
 
 # Hospedagem
 
-* Insira o endereço eletrônico público de acesso ao conteúdo publicado. 
+[Site Fila Online](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-2-e1-proj-web-t11-pmv-ads-2025-2-e1-filaonline-t11/codigo-fonte/pagina-inicial+fila/index.html)
 
 # Código-Fonte
 
