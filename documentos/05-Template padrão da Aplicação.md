@@ -33,13 +33,14 @@ As páginas terão como elementos Uma parte para o login um header rapido e prat
 - **Cupom de Desconto**, Um cupom de desconto com data de validade escolhido pelo estabelecimento .
 - **Logotipo sempre presente e visível**, reforçando o reconhecimento da marca.
 
-# Hospedagem
-
-
+# Imagens do Site 
 
 # Código-Fonte
 
 * <a href="codigo-fonte/">Código Fonte</a>
+
+# Logotipo
+
 
 # Apresentação
 
