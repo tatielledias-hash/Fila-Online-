@@ -24,8 +24,7 @@ azul primario - #154a8a
 azul secundario - #002a5e
 azul footer - #cde3f784
 amarelo - #ffcc00
-
-font-family: "Poppins", sans-serif;
+- Font-family: "Poppins", sans-serif;
 
 # Código-Fonte
 
