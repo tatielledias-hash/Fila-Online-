@@ -68,7 +68,7 @@ Os artefatos do projeto são desenvolvidos a partir de diversas plataformas e a 
 | Documentos do projeto               | GitHub                             | https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-2-e1-proj-web-t11-pmv-ads-2025-2-e1-filaonline-t11                          |
 | Projeto de Interface                | Figma                              | https://www.figma.com/design/lOnKqTSDhKrnmBfu0jCZqc/Prot%C3%B3tipo---Fila-Online?node-id=2-2&t=SdzEyFZP05JykPu2-1                            |
 | Gerenciamento do Projeto            | GitHub Projects                    | https://github.com/orgs/ICEI-PUC-Minas-PMV-ADS/projects/2467                            |
-| Hospedagem                          | GitHub Pages                       | http://....                            |
+| Hospedagem                          | GitHub Pages                       | [Fila Online](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-2-e1-proj-web-t11-pmv-ads-2025-2-e1-filaonline-t11/codigo-fonte/pagina-inicial+fila/index.html)                   |
 
 
 ### Estratégia de Organização de Codificação 
