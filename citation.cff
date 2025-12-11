@@ -11,8 +11,8 @@ authors:
     given-names: Ttielle
   - name-suffix: Professor
     affiliation: PUC Minas
-    family-names: Alberto Ferreira Gomes
-    given-names: Luiz
+    family-names: Azevedo Nigri do Carmo
+    given-names: Humberto
 keywords:
   - fila online
   - pedido online
@@ -20,3 +20,4 @@ repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-2-e1-pro
 version: 1.0.0
 
 date-released: 2025-12-5
+
